@@ -19,4 +19,4 @@ Zprostředkovatelé v průběhu času měnili způsob „překladu“ a jejich r
 
 ## Percepce
 
-Studie vyšla v Organization Science, jednom z předních časopisů o organizacích a řízení, a Vrije Universiteit Amsterdam ji zařadila mezi vyzdvihované výsledky svého výzkumu. *Doplnit: citovanost a ohlasy v další literatuře.*
+Studie vyšla v Organization Science, jednom z předních časopisů o organizacích a řízení, a Vrije Universiteit Amsterdam ji zařadila mezi vyzdvihované výsledky svého výzkumu. Podle databáze OpenAlex má přes 260 citací (Crossref uvádí 160, čísla se liší podle toho, co databáze pokrývají) a zájem o ni roste: v roce 2023 ji citovalo 38 prací, v roce 2026 už 87. Odkazují na ni hlavně texty o umělé inteligenci v organizacích a o budoucnosti práce, mimo jiné v časopisech Academy of Management Journal a Academy of Management Annals.
