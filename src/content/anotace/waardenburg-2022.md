@@ -4,7 +4,7 @@ poradi: 4
 citace: "WAARDENBURG, Lauren; Marleen HUYSMAN a Anastasia V. SERGEEVA. In the Land of the Blind, the One-Eyed Man Is King: Knowledge Brokerage in the Age of Learning Algorithms. Organization Science. 2022, roč. 33, č. 1, s. 59–82."
 odkaz: https://doi.org/10.1287/orsc.2021.1544
 autori: [Barbora]
-stav: koncept
+stav: hotovo
 ---
 
 ## Návaznost na téma

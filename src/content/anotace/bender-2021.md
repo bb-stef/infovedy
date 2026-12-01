@@ -4,7 +4,7 @@ poradi: 5
 citace: "BENDER, Emily M.; Timnit GEBRU; Angelina MCMILLAN-MAJOR a Shmargaret SHMITCHELL. On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? In: Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21). New York: ACM, 2021, s. 610–623."
 odkaz: https://doi.org/10.1145/3442188.3445922
 autori: []
-stav: koncept
+stav: hotovo
 ---
 
 ## Návaznost na téma

@@ -2,7 +2,7 @@
 title: Přehled literatury a základních přístupů
 popis: Jak se k big data přistupuje v různých oborech a jaká literatura téma formuje.
 autori: [Barbora]
-stav: koncept
+stav: hotovo
 ---
 
 Při rešerši jsme narazili na několik pohledů na big data. Píší o nich informatici, ekonomové, sociologové, filozofové, informační vědci i další odborníci. Každý obor se na ně dívá jinak a jednotlivé pohledy se navzájem doplňují a prolínají. Vybrali jsme pět z nich, od technického, který řeší, co big data jsou, po kritické a oborové, které si kladou otázky jako čí data to vlastně jsou nebo kdo se o ně stará.

@@ -4,7 +4,7 @@ poradi: 2
 citace: "HARGITTAI, Eszter. Is Bigger Always Better? Potential Biases of Big Data Derived from Social Network Sites. The ANNALS of the American Academy of Political and Social Science. 2015, roč. 659, č. 1, s. 63–76."
 odkaz: https://doi.org/10.1177/0002716215570866
 autori: [Barbora]
-stav: koncept
+stav: hotovo
 ---
 
 ## Návaznost na téma

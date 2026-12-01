@@ -3,7 +3,7 @@ title: Jak se AI objevuje na webu
 poradi: 2
 perex: Data o 2,5 milionu návštěv webových stránek ukazují, jak často se lidé s umělou inteligencí na webu skutečně setkávají.
 autori: [Olha]
-stav: koncept
+stav: hotovo
 ---
 
 ## Co se zkoumá nebo řeší

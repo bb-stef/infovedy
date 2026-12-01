@@ -247,6 +247,9 @@ body:has(.titul) .site-footer__inner { padding-block: 0.9rem 1.1rem; }
 /* ---------- Řádkové seznamy (sondy, aktivity) ---------- */
 .radky { list-style: none; margin: 0; padding: 0; max-width: 44rem; border-top: 1px solid var(--text); }
 .radky > li { border-bottom: 1px solid var(--line); }
+/* Hned pod hlavičkou stránky stačí jedna linka. */
+.page-head + .radky { border-top: 0; }
+.page-head + section > .anotace:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
 .radek { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr) auto; gap: 0 1rem; align-items: baseline; padding: 1.1rem 0 1.2rem; text-decoration: none; }
 .radek__cislo { font-style: italic; color: var(--accent); font-size: 1.3rem; line-height: 1; }
 .radek__nazev { display: block; font-size: 1.28rem; line-height: 1.25; font-weight: 520; }

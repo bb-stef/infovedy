@@ -4,7 +4,7 @@ poradi: 1
 citace: "BOYD, danah a Kate CRAWFORD. Critical Questions for Big Data: Provocations for a cultural, technological, and scholarly phenomenon. Information, Communication & Society. 2012, roč. 15, č. 5, s. 662–679."
 odkaz: https://doi.org/10.1080/1369118X.2012.678878
 autori: [Barbora]
-stav: koncept
+stav: hotovo
 ---
 
 ## Návaznost na téma

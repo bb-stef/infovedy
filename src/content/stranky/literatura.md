@@ -2,7 +2,7 @@
 title: Použitá a anotovaná literatura
 popis: Klíčové texty k tématu s vysvětlením, jak na téma navazují, a úplný seznam použitých zdrojů.
 autori: []
-stav: koncept
+stav: hotovo
 ---
 
 <!--
