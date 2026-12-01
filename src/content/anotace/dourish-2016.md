@@ -19,4 +19,4 @@ Pro nás je nejdůležitější část o neprůhlednosti. Algoritmy bývají nep
 
 ## Percepce
 
-*Doplnit: jak byl článek přijat.*
+Článek patří k často citovaným textům o algoritmické kultuře. Databáze OpenAlex u něj eviduje přes 680 citací (Crossref 332, každá databáze pokrývá jiné zdroje) a od roku 2020 ho každý rok cituje kolem 80 prací. Odkazují na něj zhruba stejnou měrou sociální vědy a informatika, méně humanitní obory a management. Navazují na něj například Nick Seaver v článku o etnografii algoritmů (Algorithms as culture, 2017) nebo Kellogg, Valentine a Christin v přehledové studii o algoritmech v práci (Algorithms at Work, 2019).
