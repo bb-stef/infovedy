@@ -9,10 +9,10 @@ Průběžný záznam práce. Každý člen týmu doplní, na čem pracoval.
 
 | Člen | Co udělal(a) |
 | --- | --- |
-| Adéla | Workshop |
-| Barbora | Koordinace, sonda, kompletace materiálu a webu |
-| Blanka | Rešerše |
-| David | Testové otázky |
-| Filip | Workshop |
-| Kamil | Rozbor zadání a portfolií z minulých let, návrh linky workshopu |
+| Adéla Gajdicová (UČO 535787) | Workshop |
+| Barbora Štefkovič (UČO 551910) | Koordinace, anotace (Hargittai, Waardenburg), kompletace materiálu a webu |
+| Blanka Vintrová (UČO 382680) | Rešerše |
+| David Juřík (UČO 488266) | Testové otázky |
+| Filip Trupl (UČO 601354) | Workshop |
+| Kamil Kaderka (UČO 555246) | Rozbor zadání a portfolií z minulých let, návrh linky workshopu |
 | Olha Pereplotchykova (UČO 531555) | Sondy – výběr studií a texty všech pěti sond |
