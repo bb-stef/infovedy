@@ -14,7 +14,7 @@ interface Props {
   aktualizovano?: Date;
   /** Nadřazená stránka (např. u jednotlivé sondy). */
   nadrazena?: { nazev: string; href: string };
-  /** Vlastní označení místo „Kapitola N“ (např. „Sonda II“). */
+  /** Označení nad nadpisem (např. „sonda 2“). */
   oznaceni?: string;
 }
 
@@ -29,7 +29,6 @@ const datum = aktualizovano?.toLocaleDateString('cs-CZ', { day: 'numeric', month
 <BaseLayout title={title} description={popis}>
   <div class="wrap material">
     <aside class="material__aside" aria-label="Obsah materiálu">
-      <p class="label">Učební materiál</p>
       <ObsahMaterialu kapitoly={kapitoly} aktivni={cislo} />
     </aside>
 
@@ -40,11 +39,15 @@ const datum = aktualizovano?.toLocaleDateString('cs-CZ', { day: 'numeric', month
 
     <article class="material__body">
       <header class="page-head">
-        <p class="label">
-          {nadrazena ? <a href={nadrazena.href}>{nadrazena.nazev}</a> : null}
-          {nadrazena && oznaceni ? ' — ' : null}
-          {oznaceni ?? (nadrazena ? null : `Kapitola ${Number(cislo)}`)}
-        </p>
+        {
+          (nadrazena || oznaceni) && (
+            <p class="label">
+              {nadrazena ? <a href={nadrazena.href}>{nadrazena.nazev}</a> : null}
+              {nadrazena && oznaceni ? ' — ' : null}
+              {oznaceni}
+            </p>
+          )
+        }
         <h1>{title}</h1>
         {popis && <p class="lead">{popis}</p>}
         {
@@ -62,16 +65,16 @@ const datum = aktualizovano?.toLocaleDateString('cs-CZ', { day: 'numeric', month
 
       {
         (predchozi || dalsi) && (
-          <nav class="pager" aria-label="Další kapitoly">
+          <nav class="pager" aria-label="Další části materiálu">
             {predchozi && (
               <a href={predchozi.href} rel="prev">
-                <span class="mono">← Kapitola {Number(predchozi.cislo)}</span>
+                <span class="mono">← Předchozí</span>
                 <span>{predchozi.nazev}</span>
               </a>
             )}
             {dalsi && (
               <a href={dalsi.href} rel="next" class="pager__next">
-                <span class="mono">Kapitola {Number(dalsi.cislo)} →</span>
+                <span class="mono">Další →</span>
                 <span>{dalsi.nazev}</span>
               </a>
             )}

@@ -1,6 +1,5 @@
 ---
 title: Kdo co dělal
-popis: Popis práce jednotlivých přispěvatelů.
 autori: []
 stav: koncept
 ---

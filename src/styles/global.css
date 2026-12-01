@@ -155,35 +155,38 @@ h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
 .pracovni-poznamka strong { color: var(--text); font-weight: 600; }
 
 /* ---------- Titulní strana ---------- */
-.titul { padding-block: clamp(2.5rem, 8vw, 5.5rem) 2.5rem; border-bottom: 3px double var(--line-strong); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: center; }
+.titul { padding-block: clamp(1.5rem, 4vw, 2.25rem) 1.75rem; border-bottom: 3px double var(--line-strong); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: center; }
 .titul__text { min-width: 0; }
-.titul__ilustrace { width: clamp(13rem, 26vw, 21rem); height: auto; display: block; }
+.titul__ilustrace { width: clamp(9rem, 15vw, 12.5rem); height: auto; display: block; }
 .titul__ilustrace .bod { fill: var(--line-strong); }
 .titul__ilustrace .bod--nalez { fill: var(--accent); }
 .titul__ilustrace .lupa { fill: none; stroke: var(--accent); stroke-width: 1.5; }
 .titul__ilustrace .lupa-rukojet { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
 .titul__horni { font-family: var(--font-sans); font-size: 0.78rem; color: var(--faint); margin: 0; }
-.titul h1 { font-size: clamp(3.6rem, 13vw, 8rem); font-weight: 400; letter-spacing: -0.035em; line-height: 0.92; margin: 1.25rem 0 0; }
+.titul h1 { font-size: clamp(3.4rem, 9vw, 5.25rem); font-weight: 400; letter-spacing: -0.035em; line-height: 0.92; margin: 0.75rem 0 0; }
 .titul h1 em { font-weight: 300; }
-.titul__podtitul { font-size: clamp(1.25rem, 2.6vw, 1.6rem); font-style: italic; color: var(--muted); margin: 1rem 0 0; max-width: 34rem; line-height: 1.35; }
+.titul__podtitul { font-size: clamp(1.2rem, 2.2vw, 1.4rem); font-style: italic; color: var(--muted); margin: 0.75rem 0 0; max-width: 34rem; line-height: 1.35; }
 
-.titul-obsah { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem 4.5rem; margin-top: 2.75rem; }
+.titul-obsah { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem 3.5rem; margin-top: 1.5rem; align-items: start; }
+.titul-panel { background: var(--soft); padding: 1rem 1.35rem 1.1rem; border-top: 3px solid var(--accent); }
+body:has(.titul) .site-footer { margin-top: 1.5rem; }
+body:has(.titul) .site-footer__inner { padding-block: 0.9rem 1.1rem; }
 .titul-obsah h2 { font-size: 1rem; font-weight: 600; font-family: var(--font-sans); margin: 0 0 0.9rem; letter-spacing: 0.01em; }
 .titul-obsah h2 a { text-decoration: none; }
 
 /* Obsah s tečkovými vodítky jako v knize */
 .knizni-obsah { list-style: none; margin: 0; padding: 0; font-size: 1.12rem; }
-.knizni-obsah li + li { margin-top: 0.15rem; }
-.knizni-obsah a { display: flex; align-items: baseline; gap: 0.6rem; padding: 0.3rem 0; text-decoration: none; }
+.knizni-obsah li + li { margin-top: 0.05rem; }
+.knizni-obsah a { display: flex; align-items: baseline; gap: 0.6rem; padding: 0.2rem 0; text-decoration: none; }
 .knizni-obsah .toc__cislo { color: var(--accent); font-variant-numeric: oldstyle-nums; min-width: 1.1rem; }
 .knizni-obsah .voditko { flex: 1; border-bottom: 1px dotted var(--line-strong); transform: translateY(-0.3em); min-width: 1rem; }
 .knizni-obsah a:hover .toc__nazev { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.18em; }
 .knizni-obsah .stav-tecka { align-self: center; }
 
-.blok + .blok { margin-top: 2.25rem; }
+.blok + .blok { margin-top: 1.5rem; }
 .blok p { margin: 0 0 0.6rem; }
 .terminy { list-style: none; padding: 0; margin: 0 0 0.75rem; }
-.terminy li { display: flex; gap: 0.75rem; align-items: baseline; padding: 0.35rem 0; border-bottom: 1px solid var(--line); }
+.terminy li { display: flex; gap: 0.75rem; align-items: baseline; padding: 0.25rem 0; border-bottom: 1px solid var(--line); }
 .terminy li:first-child { border-top: 1px solid var(--line); }
 .terminy .mono { min-width: 5.5rem; }
 .tiraz { font-size: 0.98rem; color: var(--muted); }
