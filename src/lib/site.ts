@@ -15,7 +15,7 @@ export const SITE = {
   instituceUrl: 'https://kisk.phil.muni.cz',
   semestr: 'podzim 2026',
   /** Doplnit odkaz na prezentaci v Mentimetru, až bude připravená. */
-  mentimeterUrl: '',
+  mentimeterUrl: 'https://www.menti.com/alzik6dpe6x8',
   terminyWorkshopu: ['4. 12. 2026', '11. 12. 2026'],
   tym: ['Adéla', 'Barbora', 'Blanka', 'David', 'Filip', 'Kamil', 'Olha'],
 } as const;

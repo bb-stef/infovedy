@@ -8,6 +8,8 @@ situace: >-
 zdroje:
   - nazev: "Time: Google Flu Trends and big data problems"
     odkaz: https://time.com/23782/google-flu-trends-big-data-problems/
+  - nazev: "Lazer a kol.: The Parable of Google Flu: Traps in Big Data Analysis (Science, 2014)"
+    odkaz: https://doi.org/10.1126/science.1248506
 autori: []
 stav: koncept
 ---

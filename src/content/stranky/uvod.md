@@ -1,7 +1,7 @@
 ---
 title: Úvod do tématu a vymezení subtémat
 popis: Co jsou big data, jak se vymezují a co se v rámci tématu zkoumá.
-autori: []
+autori: [Blanka]
 stav: koncept
 ---
 
@@ -84,10 +84,10 @@ Různorodost dat nespočívá pouze v mnoha typech dat, ale také v různorodost
 
 [^mcafee]: MCAFEE, Andrew a Erik BRYNJOLFSSON. Big data: the management revolution. *Harvard Business Review*. 2012, roč. 90, č. 10, s. 60–66, 68, 128. ISSN 0017-8012.
 
-[^paradigms]: *Big Data: Principles and Paradigms*. [Doplnit úplnou citaci.]
+[^paradigms]: BUYYA, Rajkumar; Rodrigo N. CALHEIROS a Amir Vahid DASTJERDI, ed. *Big Data: Principles and Paradigms*. Elsevier, 2016, s. 36. ISBN 978-0-12-805394-2.
 
 [^nist]: NIST BIG DATA PUBLIC WORKING GROUP DEFINITIONS AND TAXONOMIES SUBGROUP. *NIST Big Data Interoperability Framework: Volume 1, Definitions*. National Institute of Standards and Technology, 2015. DOI: [10.6028/NIST.SP.1500-1](https://doi.org/10.6028/NIST.SP.1500-1)
 
 [^kitchin]: KITCHIN, Rob a Gavin MCARDLE. What makes Big Data, Big Data? Exploring the ontological characteristics of 26 datasets. *Big Data & Society*. 2016, roč. 3, č. 1. ISSN 2053-9517. DOI: [10.1177/2053951716631130](https://doi.org/10.1177/2053951716631130)
 
-[^value]: Big Data for Creating and Capturing Value in the Digitalized Environment: Unpacking the Effects of Volume, Variety, and Veracity on Firm Performance. DOI: [10.1111/jpim.12545](https://doi.org/10.1111/jpim.12545) [Doplnit autory.]
+[^value]: CAPPA, Francesco; Raffaele ORIANI; Enzo PERUFFO a Ian MCCARTHY. Big Data for Creating and Capturing Value in the Digitalized Environment: Unpacking the Effects of Volume, Variety, and Veracity on Firm Performance. *Journal of Product Innovation Management*. 2021, roč. 38, č. 1, s. 49–67. DOI: [10.1111/jpim.12545](https://doi.org/10.1111/jpim.12545)

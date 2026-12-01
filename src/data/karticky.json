@@ -1,6 +1,10 @@
 [
-  { "id": "k01", "text": "Doplnit typ dat 1" },
-  { "id": "k02", "text": "Doplnit typ dat 2" },
-  { "id": "k03", "text": "Doplnit typ dat 3" },
-  { "id": "k04", "text": "Doplnit typ dat 4" }
+  { "id": "k01", "text": "Docházka v Excelu" },
+  { "id": "k02", "text": "Výpůjčky městské knihovny" },
+  { "id": "k03", "text": "Elektroměr jedné domácnosti" },
+  { "id": "k04", "text": "Elektroměry celé ČR" },
+  { "id": "k05", "text": "GPS mobilů v Brně" },
+  { "id": "k06", "text": "Platby kartou v ČR" },
+  { "id": "k07", "text": "Kamery v MHD" },
+  { "id": "k08", "text": "Dotazy na Googlu" }
 ]

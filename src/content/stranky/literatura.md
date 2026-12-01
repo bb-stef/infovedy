@@ -8,15 +8,14 @@ stav: koncept
 <!--
 Úplný seznam použité literatury (ČSN ISO 690), řazený abecedně.
 Anotace klíčových textů se píšou zvlášť do src/content/anotace/.
-Položky označené [doplnit] je potřeba zkontrolovat.
 -->
 
 - BENDER, Emily M.; Timnit GEBRU; Angelina MCMILLAN-MAJOR a Shmargaret SHMITCHELL. On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? In: *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21)*. New York: ACM, 2021, s. 610–623. DOI: [10.1145/3442188.3445922](https://doi.org/10.1145/3442188.3445922)
-- *Big Data: Principles and Paradigms*. [doplnit úplnou citaci]
-- Big Data for Creating and Capturing Value in the Digitalized Environment: Unpacking the Effects of Volume, Variety, and Veracity on Firm Performance. DOI: [10.1111/jpim.12545](https://doi.org/10.1111/jpim.12545) [doplnit autory]
 - BOGOMOLOV, Y.; A. BELYI; O. MIKEŠ a S. SOBOLEVSKY. Urban Zoning Using Intraday Mobile Phone-Based Commuter Patterns in the City of Brno. In: GERVASI, O. a kol., ed. *Computational Science and Its Applications – ICCSA 2023*. Cham: Springer, 2023. Lecture Notes in Computer Science, sv. 13957. DOI: [10.1007/978-3-031-36808-0_35](https://doi.org/10.1007/978-3-031-36808-0_35)
 - BOGOMOLOV, Y.; A. BELYI a S. SOBOLEVSKY. Urban delineation through a prism of intraday commute patterns. *Frontiers in Big Data*. 2024, roč. 7, 1356116. DOI: [10.3389/fdata.2024.1356116](https://doi.org/10.3389/fdata.2024.1356116)
 - BOYD, danah a Kate CRAWFORD. Critical Questions for Big Data: Provocations for a cultural, technological, and scholarly phenomenon. *Information, Communication & Society*. 2012, roč. 15, č. 5, s. 662–679. DOI: [10.1080/1369118X.2012.678878](https://doi.org/10.1080/1369118X.2012.678878)
+- BUYYA, Rajkumar; Rodrigo N. CALHEIROS a Amir Vahid DASTJERDI, ed. *Big Data: Principles and Paradigms*. Elsevier, 2016. ISBN 978-0-12-805394-2.
+- CAPPA, Francesco; Raffaele ORIANI; Enzo PERUFFO a Ian MCCARTHY. Big Data for Creating and Capturing Value in the Digitalized Environment: Unpacking the Effects of Volume, Variety, and Veracity on Firm Performance. *Journal of Product Innovation Management*. 2021, roč. 38, č. 1, s. 49–67. DOI: [10.1111/jpim.12545](https://doi.org/10.1111/jpim.12545)
 - CHAPEKIS, A.; A. LIEB; S. SHAH a A. SMITH. *What Web Browsing Data Tells Us About How AI Appears Online* [online]. Pew Research Center, 23. 5. 2025. Dostupné z: <https://www.pewresearch.org/data-labs/2025/05/23/what-web-browsing-data-tells-us-about-how-ai-appears-online/>
 - COX, Michael a David ELLSWORTH. Application-controlled demand paging for out-of-core visualization. In: *Proceedings. Visualization '97*. 1997. DOI: [10.1109/VISUAL.1997.663888](https://doi.org/10.1109/VISUAL.1997.663888)
 - ČERNÝ, Michal. Big data a jejich možnosti v kontextu knihoven. *Knihovna*. Roč. 24, č. 1, s. 104–111. ISSN 1801-3252.
