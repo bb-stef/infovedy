@@ -1,6 +1,6 @@
 ---
 title: Algorithms and their others
-poradi: 1
+poradi: 3
 citace: "DOURISH, Paul. Algorithms and their others: Algorithmic culture in context. Big Data & Society. 2016, roč. 3, č. 2."
 odkaz: https://doi.org/10.1177/2053951716665128
 autori: []
@@ -9,7 +9,7 @@ stav: koncept
 
 ## Návaznost na téma
 
-Článek se hodí do teoretické části jako kritický, společenskovědní pohled. Jako anotovaný text tvoří dvojici s Crawford: ona řeší zkreslení při sběru dat, Dourish zkreslení při jejich interpretaci.
+Článek patří ke kritickému, společenskovědnímu pohledu na big data. Tvoří dvojici s textem boyd a Crawford: ty se zaměřují hlavně na zkreslení při sběru dat, Dourish na zkreslení při jejich interpretaci.
 
 ## Přínos
 

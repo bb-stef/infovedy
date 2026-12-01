@@ -30,6 +30,8 @@ V rámci intenzivní marže se příliv uprchlíků statisticky projevil v počt
 
 ## Přínos
 
+Studie nevychází z big data v užším smyslu: jejím základem je výběrové šetření. Do sond jsme ji zařadili, protože ukazuje typickou práci s velkými propojenými soubory dat – statisíce pozorování, administrativní záznamy a strojové učení (Random Forest) použité k jejich propojení.
+
 Studie kombinuje individuální data na mikroúrovni se čtvrtletními administrativními záznamy z velkých databází. Autorky navíc vyřešily problém ztráty unikátních identifikátorů osob: panelovou strukturu obnovily dvoustupňovým párováním, nejprve deterministicky podle neměnných charakteristik a poté pravděpodobnostně pomocí modelu Random Forest.
 
 ## Zdroje

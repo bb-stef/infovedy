@@ -1,6 +1,6 @@
 ---
 title: On the Dangers of Stochastic Parrots
-poradi: 2
+poradi: 5
 citace: "BENDER, Emily M.; Timnit GEBRU; Angelina MCMILLAN-MAJOR a Shmargaret SHMITCHELL. On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? In: Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (FAccT '21). New York: ACM, 2021, s. 610–623."
 odkaz: https://doi.org/10.1145/3442188.3445922
 autori: []
@@ -9,7 +9,7 @@ stav: koncept
 
 ## Návaznost na téma
 
-Článek je mostem mezi big data a umělou inteligencí. Ve workshopu podporuje otázku, zda víc dat znamená víc poznání.
+Článek propojuje big data s umělou inteligencí, které se týkají i dvě naše sondy. Klade stejnou otázku jako celý materiál: znamená víc dat víc poznání?
 
 ## Přínos
 

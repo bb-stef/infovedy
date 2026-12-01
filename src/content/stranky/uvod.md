@@ -15,11 +15,11 @@ Obecně jsou pojmem big data označovány soubory dat, jejichž velikost, složi
 
 Chápání toho, co big data jsou a co naopak nejsou, se historicky vyvíjelo v závislosti na vývoji informačních technologií. Jako příklad nám může posloužit původní vymezení problému velkých dat, které ve své práci popsali Michael Cox a David Ellsworth: problém velkých dat pro ně znamenal, že velikost datové sady překročila kapacitu hlavní operační paměti a také kapacitu lokálních či vzdálených disků.[^cox]
 
-Oproti tomu se dnes měřítko pro velká data pohybuje mezi terabajty a zettabajty. Do éry zettabajtů (10<sup>21</sup> B) se podle analýz společnosti Cisco dostal svět v roce 2016.[^wu]
+Oproti tomu se dnes měřítko pro big data pohybuje mezi terabajty a zettabajty. Do éry zettabajtů (10<sup>21</sup> B) se podle analýz společnosti Cisco dostal svět v roce 2016.[^wu]
 
 ## Model V
 
-Velká data byla původně definována a spojována se třemi základními koncepty: objem (*Volume*), rychlost (*Velocity*) a různorodost (*Variety*).[^mcafee] Tyto tři koncepty byly později rozšířeny ještě o proměnlivost (*Variability*) a hodnotu či užitečnost informací, které data nesou (*Value*).
+Big data byla původně definována a spojována se třemi základními koncepty: objem (*Volume*), rychlost (*Velocity*) a různorodost (*Variety*).[^mcafee] Později k nim různí autoři přidali další „V“, které shrnujeme níže.
 
 ### Volume (objem)
 
@@ -37,10 +37,10 @@ Data mohou vznikat:
 - **kontinuálně v reálném čase** – nepřetržitě každou vteřinu (např. elektroměr, senzor, GPS poloha telefonu),
 - **sporadicky v reálném čase** – nárazově podle událostí (kliknutí na webu, nákup kartou apod.).
 
-Podle toho se rozhoduji, zda chci data zpracovat:
+Podle toho se rozhodujeme, zda data zpracujeme:
 
-- **ihned (real time)** – ve chvíli, kdy informace okamžitě ztrácí svou hodnotu nebo musím na zjištění okamžitě reagovat, tzv. fast data (např. bankovní systémy a odhalování platebních podvodů),
-- **později dávkově (batch)** – stačí mi souhrn za den, hodinu, měsíc apod. Dávkově zpracovaná data často poskytují spolehlivý a metodicky vyčištěný celek, proto mohou sloužit pro koncepční a politická rozhodnutí.[^paradigms]
+- **ihned (real time)** – ve chvíli, kdy informace rychle ztrácí hodnotu nebo je potřeba na zjištění okamžitě reagovat, tzv. fast data (např. bankovní systémy a odhalování platebních podvodů),
+- **později dávkově (batch)** – stačí souhrn za den, hodinu, měsíc apod. Dávkově zpracovaná data často poskytují spolehlivý a metodicky vyčištěný celek, proto mohou sloužit pro koncepční a politická rozhodnutí.[^paradigms]
 
 ### Variety (různorodost)
 
@@ -67,6 +67,8 @@ Různorodost dat nespočívá pouze v mnoha typech dat, ale také v různorodost
 
 - **Výzkum samotných velkých dat** – jak je získávat, ukládat, propojovat, analyzovat, interpretovat a bezpečně využívat.
 - **Výzkum s pomocí velkých dat** – jak rozsáhlé soubory využívat k poznávání konkrétních jevů; v našem oboru například k poznávání informačního chování.
+
+Konkrétní příklady obou směrů ukazujeme v kapitole Sondy, různé pohledy na téma v kapitole Přehled literatury a základních přístupů.
 
 ## Subtémata
 

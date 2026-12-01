@@ -16,7 +16,7 @@ autori: []
 stav: koncept
 ---
 
-Svítící kruhy byly trasy vojáků, kteří si na vojenských základnách zaznamenávali cvičení. V odlehlých oblastech byli téměř jedinými uživateli aplikace, a jejich trasy proto na mapě vynikly. Byly tak podrobné, že prozrazovaly polohu a velikost základen, obvyklé trasy hlídek i denní režim jejich obyvatel – přestože satelitní mapy tato místa cíleně neukazují.
+Svítící kruhy byly trasy vojáků, kteří si na vojenských základnách zaznamenávali cvičení. V odlehlých oblastech byli téměř jedinými uživateli aplikace, a jejich trasy proto na mapě vynikly. Byly tak podrobné, že prozrazovaly polohu a velikost základen, obvyklé trasy hlídek i denní režim jejich obyvatel.
 
 Každý voják přitom sdílel jen svou vlastní trasu a nikdo nezveřejnil polohu základny. Tu prozradilo až propojení dat od všech dohromady. Mnozí si navíc zapomněli nastavit soukromý profil.
 

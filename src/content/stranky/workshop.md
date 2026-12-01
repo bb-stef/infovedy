@@ -23,13 +23,9 @@ osnova:
 
 ## Cíl
 
-Workshop nemá být klasickou prezentací, kde si každý odříká svou část. Big data jsou široké téma a za 45 minut je neprobereme celé. Chceme proto:
+Nechceme klasickou prezentaci, kde si každý odříká svou část. Za 45 minut big data celá neprobereme, a tak po krátkém vysvětlení dáme účastníkům skutečné případy a necháme je, ať na problémy s kvalitou dat, interpretací a soukromím přijdou sami.
 
-1. stručně vysvětlit, co big data jsou a jaké mají charakteristiky,
-2. dát účastníkům reálný problém a nechat je s ním pracovat,
-3. přes něj se dostat ke kvalitě dat, interpretaci, soukromí a biasu.
-
-Účastníci by si neměli odnést jen definice, ale na vlastní kůži pochopit, že hranice big data není pevná, že víc dat automaticky neznamená přesnější výsledek a že propojená data o člověku prozradí mnohem víc, než sám sdílel.
+Chceme, aby si odnesli tři věci: hranice big data není pevná, víc dat neznamená automaticky přesnější výsledek a propojená data o člověku prozradí víc, než sám sdílel.
 
 ## Organizace
 

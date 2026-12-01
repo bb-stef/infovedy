@@ -16,7 +16,7 @@ const rozpracovaneSondy = sondy.filter((s) => s.data.stav !== 'chybi').length;
     <header class="titul">
       <p class="titul__horni">{SITE.predmet} — {SITE.instituce} — {SITE.semestr}</p>
       <h1>Big Data</h1>
-      <p class="titul__podtitul">Studijní materiál a&nbsp;workshop o&nbsp;tom, co velká data jsou, k&nbsp;čemu slouží a&nbsp;kde selhávají.</p>
+      <p class="titul__podtitul">Studijní materiál a&nbsp;workshop o&nbsp;big data a&nbsp;o&nbsp;tom, proč víc dat neznamená automaticky víc poznání.</p>
     </header>
 
     <div class="titul-obsah">
@@ -56,9 +56,6 @@ const rozpracovaneSondy = sondy.filter((s) => s.data.stav !== 'chybi').length;
         <section class="blok tiraz" aria-labelledby="tiraz-nadpis">
           <h2 id="tiraz-nadpis">Připravili</h2>
           <p>{SITE.tym.join(', ')}.</p>
-          <p>
-            Materiál prochází dvěma koly úprav podle zpětné vazby — co se změnilo, je v&nbsp;<a href={url('verze/')}>úpravách</a>.
-          </p>
         </section>
       </div>
     </div>

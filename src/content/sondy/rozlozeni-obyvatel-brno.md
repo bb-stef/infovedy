@@ -1,7 +1,7 @@
 ---
 title: Kolik lidí je právě v centru Brna
 poradi: 5
-perex: Mobilní data ukazují, kde se lidé během dne skutečně nacházejí – a že sčítání lidu jejich počet v centru výrazně podhodnocuje.
+perex: Podle mobilních dat je v centru Brna během dne víc lidí, než ukazuje sčítání lidu.
 autori: [Olha]
 stav: koncept
 ---
