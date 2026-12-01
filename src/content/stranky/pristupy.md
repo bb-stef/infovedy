@@ -5,7 +5,7 @@ autori: [Barbora]
 stav: koncept
 ---
 
-O big data píší informatici, ekonomové, sociologové, filozofové i informační vědci a každý obor se ptá na něco jiného. Při čtení literatury jsme narazili na pět opakujících se pohledů. Řadíme je od technického, který řeší, co big data jsou, po kritické a oborové, které se ptají, čí data to jsou a kdo se o ně stará. Navzájem se nevylučují, spíš se doplňují.
+Při rešerši jsme narazili na několik pohledů na big data. Píší o nich informatici, ekonomové, sociologové, filozofové, informační vědci i další odborníci. Každý obor se na ně dívá jinak a jednotlivé pohledy se navzájem doplňují a prolínají. Vybrali jsme pět z nich, kritických i oborových, které si kladou otázky jako čí data to vlastně jsou nebo kdo se o ně stará.
 
 ## Technický přístup
 

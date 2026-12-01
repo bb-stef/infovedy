@@ -9,14 +9,37 @@ const sondy = await getCollection('sondy');
 const anotace = await getCollection('anotace');
 const otazky = await getCollection('otazky');
 const rozpracovaneSondy = sondy.filter((s) => s.data.stav !== 'chybi').length;
+
+// Ilustrace: hodně datových bodů, ale jen pár z nich pod lupou něco znamená.
+let seed = 7;
+const nahoda = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+const lupa = { x: 118, y: 104, r: 46 };
+const body: { x: number; y: number; r: number; nalez: boolean }[] = [];
+for (let radek = 0; radek < 13; radek++) {
+  for (let sloupec = 0; sloupec < 13; sloupec++) {
+    const x = 14 + sloupec * 18 + (nahoda() - 0.5) * 6;
+    const y = 14 + radek * 18 + (nahoda() - 0.5) * 6;
+    const hustota = 0.25 + 0.7 * ((sloupec + radek) / 24);
+    if (nahoda() > hustota) continue;
+    const vLupe = Math.hypot(x - lupa.x, y - lupa.y) < lupa.r - 6;
+    body.push({ x, y, r: 1.6 + nahoda() * 1.4, nalez: vLupe && nahoda() < 0.45 });
+  }
+}
 ---
 
 <BaseLayout>
   <div class="wrap">
     <header class="titul">
-      <p class="titul__horni">{SITE.predmet} — {SITE.instituce} — {SITE.semestr}</p>
-      <h1>Big Data</h1>
-      <p class="titul__podtitul">Studijní materiál a&nbsp;workshop o&nbsp;big data a&nbsp;o&nbsp;tom, proč víc dat neznamená automaticky víc poznání.</p>
+      <div class="titul__text">
+        <p class="titul__horni">{SITE.predmet} — {SITE.instituce} — {SITE.semestr}</p>
+        <h1>Big Data</h1>
+        <p class="titul__podtitul">Studijní materiál a&nbsp;workshop o&nbsp;big data a&nbsp;o&nbsp;tom, proč víc dat neznamená automaticky víc poznání.</p>
+      </div>
+      <svg class="titul__ilustrace" viewBox="0 0 250 250" aria-hidden="true" focusable="false">
+        {body.map((b) => <circle class:list={['bod', { 'bod--nalez': b.nalez }]} cx={b.x.toFixed(1)} cy={b.y.toFixed(1)} r={b.r.toFixed(1)} />)}
+        <circle class="lupa" cx={lupa.x} cy={lupa.y} r={lupa.r} />
+        <line class="lupa-rukojet" x1={lupa.x + lupa.r * 0.71} y1={lupa.y + lupa.r * 0.71} x2={lupa.x + lupa.r * 1.25} y2={lupa.y + lupa.r * 1.25} />
+      </svg>
     </header>
 
     <div class="titul-obsah">

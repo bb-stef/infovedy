@@ -111,7 +111,7 @@ h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
 .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; align-items: baseline; margin: 0.9rem 0 0; font-family: var(--font-sans); font-size: 0.78rem; color: var(--faint); }
 .meta a { color: inherit; }
 .mono { font-family: var(--font-sans); font-size: 0.78rem; color: var(--faint); }
-.lead { font-size: 1.22rem; line-height: 1.5; font-style: italic; color: var(--muted); max-width: var(--prose); margin: 0.6rem 0 0; }
+.lead { font-size: 1.22rem; line-height: 1.5; font-style: italic; color: var(--muted); margin: 0.6rem 0 0; text-wrap: pretty; }
 .cislo { font-variant-numeric: oldstyle-nums proportional-nums; }
 
 /* ---------- Režim „pracovní verze“ ----------
@@ -155,7 +155,13 @@ h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
 .pracovni-poznamka strong { color: var(--text); font-weight: 600; }
 
 /* ---------- Titulní strana ---------- */
-.titul { padding-block: clamp(2.5rem, 8vw, 5.5rem) 2.5rem; border-bottom: 3px double var(--line-strong); }
+.titul { padding-block: clamp(2.5rem, 8vw, 5.5rem) 2.5rem; border-bottom: 3px double var(--line-strong); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: center; }
+.titul__text { min-width: 0; }
+.titul__ilustrace { width: clamp(13rem, 26vw, 21rem); height: auto; display: block; }
+.titul__ilustrace .bod { fill: var(--line-strong); }
+.titul__ilustrace .bod--nalez { fill: var(--accent); }
+.titul__ilustrace .lupa { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.titul__ilustrace .lupa-rukojet { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
 .titul__horni { font-family: var(--font-sans); font-size: 0.78rem; color: var(--faint); margin: 0; }
 .titul h1 { font-size: clamp(3.6rem, 13vw, 8rem); font-weight: 400; letter-spacing: -0.035em; line-height: 0.92; margin: 1.25rem 0 0; }
 .titul h1 em { font-weight: 300; }
@@ -220,9 +226,9 @@ h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
 .prose hr { border: 0; text-align: center; margin: 2.5rem 0; }
 .prose hr::after { content: "⁂"; color: var(--faint); }
 
-.prose table, .tabulka { width: 100%; border-collapse: collapse; margin: 1.5rem 0 1.75rem; font-family: var(--font-sans); font-size: 0.82rem; line-height: 1.45; display: block; overflow-x: auto; hyphens: manual; }
+.prose table, .tabulka { width: 100%; border-collapse: collapse; margin: 1.5rem 0 1.75rem; font-family: var(--font-serif); font-size: 0.95rem; line-height: 1.45; display: block; overflow-x: auto; hyphens: manual; }
 .prose th, .prose td, .tabulka th, .tabulka td { text-align: left; vertical-align: top; padding: 0.5rem 1rem 0.5rem 0; border-bottom: 1px solid var(--line); }
-.prose thead th, .tabulka thead th { font-weight: 600; color: var(--text); border-bottom: 1px solid var(--text); }
+.prose thead th, .tabulka thead th { font-family: var(--font-sans); font-size: 0.78rem; font-weight: 600; color: var(--text); border-bottom: 1px solid var(--text); }
 .prose table, .tabulka { border-top: 1px solid var(--text); }
 
 /* Poznámky pod čarou (citace) */
@@ -332,6 +338,8 @@ a.radek:hover .radek__nazev { text-decoration: underline; text-decoration-color:
 @media (max-width: 52rem) {
   :root { font-size: 106.25%; }
   .titul-obsah { grid-template-columns: 1fr; }
+  .titul { grid-template-columns: 1fr; }
+  .titul__ilustrace { display: none; }
   .material { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-top: 1.5rem; }
   .material__aside { display: none; }
   .material__toc-mobile { display: block; border-top: 1px solid var(--text); border-bottom: 1px solid var(--line); font-family: var(--font-sans); }

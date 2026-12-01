@@ -11,11 +11,7 @@ const anotace = await Promise.all(
 ---
 
 <StrankaMaterialu id="literatura" cislo="04">
-  <section slot="pred" aria-labelledby="anotace-nadpis" style="margin-bottom: 3rem">
-    <h2 id="anotace-nadpis" style="margin-top: 0">Klíčové texty</h2>
-    <p class="upozorneni">
-      <span>U každého textu uvádíme, jak navazuje na téma, co přináší a jak byl přijat.</span>
-    </p>
+  <section slot="pred" aria-label="Anotované texty" style="margin-bottom: 3rem">
     {
       anotace.length === 0 ? (
         <div class="prazdne">
