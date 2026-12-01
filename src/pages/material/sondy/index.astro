@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import MaterialLayout from '../../../layouts/MaterialLayout.astro';
 import StavBadge from '../../../components/StavBadge.astro';
-import { rimske, url } from '../../../lib/site';
+import { url } from '../../../lib/site';
 
 const sondy = (await getCollection('sondy')).sort((a, b) => a.data.poradi - b.data.poradi);
 ---
@@ -17,7 +17,7 @@ const sondy = (await getCollection('sondy')).sort((a, b) => a.data.poradi - b.da
       sondy.map((s) => (
         <li>
           <a class="radek" href={url(`material/sondy/${s.id}/`)}>
-            <span class="radek__cislo">{rimske(s.data.poradi)}</span>
+            <span class="radek__cislo">{s.data.poradi}</span>
             <span>
               <span class="radek__nazev">{s.data.title}</span>
               {s.data.perex && <span class="radek__popis">{s.data.perex}</span>}

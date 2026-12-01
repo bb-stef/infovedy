@@ -2,7 +2,7 @@
 title: Ukrajinští uprchlíci a český trh práce
 poradi: 3
 perex: Ovlivnil příliv uprchlíků v roce 2022 zaměstnanost místních? Studie hledá odpověď ve statisících pozorování.
-autori: []
+autori: [Olha]
 stav: koncept
 ---
 

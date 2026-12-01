@@ -2,25 +2,26 @@
    Big Data · ISKM01
    Vzhled tištěné studijní čítanky: serifová sazba (Newsreader),
    drobné popisky v grotesku (Schibsted Grotesk), linky místo karet,
-   jedna akcentní barva (červeň katalogizačního lístku).
+   chladná neutrální „papírová“ základna, jedna hlavní barva (tmavě
+   modrá inkoustová) a zvlášť vyhrazené barvy pro správně/chybně.
    ------------------------------------------------------------------ */
 
 :root {
-  --bg: #f6f4ef;
-  --surface: #fbfaf7;
-  --soft: #eeebe3;
-  --text: #1c1b18;
-  --muted: #5e5a52;
-  --faint: #8a857a;
-  --line: #dcd6ca;
-  --line-strong: #b5ae9f;
-  --accent: #9b2d20;
-  --accent-soft: #f3e5e0;
-  --ok: #3f6b4a;
-  --ok-soft: #e4ece2;
-  --wip: #9a7a2c;
-  --bad: #9b2d20;
-  --bad-soft: #f3e5e0;
+  --bg: #f5f5f2;
+  --surface: #fbfbf9;
+  --soft: #eceeeb;
+  --text: #1b1f24;
+  --muted: #535a63;
+  --faint: #7f868d;
+  --line: #d8dcdc;
+  --line-strong: #a9b0b5;
+  --accent: #1f4e79;
+  --accent-soft: #e2eaf2;
+  --ok: #2f6b45;
+  --ok-soft: #e2ede5;
+  --wip: #8a6a1f;
+  --bad: #a3352b;
+  --bad-soft: #f5e3e0;
 
   --font-serif: 'Newsreader Variable', 'Iowan Old Style', Georgia, serif;
   --font-sans: 'Schibsted Grotesk Variable', system-ui, sans-serif;
@@ -42,41 +43,41 @@
    Hodnoty jsou v obou blocích stejné — při úpravě měňte oba. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-motiv="svetly"]) {
-    --bg: #151412;
-    --surface: #1c1a17;
-    --soft: #24221e;
-    --text: #e9e5db;
-    --muted: #b0aa9e;
-    --faint: #847e72;
-    --line: #2f2c27;
-    --line-strong: #4b463e;
-    --accent: #e3876f;
-    --accent-soft: #38221c;
-    --ok: #91c09a;
-    --ok-soft: #1f2b21;
-    --wip: #d2b56e;
-    --bad: #e3876f;
-    --bad-soft: #38221c;
+    --bg: #121519;
+    --surface: #181c21;
+    --soft: #1f242a;
+    --text: #e6e9ec;
+    --muted: #a9b1ba;
+    --faint: #78818b;
+    --line: #2a3037;
+    --line-strong: #444c55;
+    --accent: #8cb8e6;
+    --accent-soft: #1c2a38;
+    --ok: #8fc59c;
+    --ok-soft: #1c2a20;
+    --wip: #d9b465;
+    --bad: #ee8f80;
+    --bad-soft: #3a201c;
     color-scheme: dark;
   }
 }
 
 :root[data-motiv="tmavy"] {
-  --bg: #151412;
-  --surface: #1c1a17;
-  --soft: #24221e;
-  --text: #e9e5db;
-  --muted: #b0aa9e;
-  --faint: #847e72;
-  --line: #2f2c27;
-  --line-strong: #4b463e;
-  --accent: #e3876f;
-  --accent-soft: #38221c;
-  --ok: #91c09a;
-  --ok-soft: #1f2b21;
-  --wip: #d2b56e;
-  --bad: #e3876f;
-  --bad-soft: #38221c;
+  --bg: #121519;
+  --surface: #181c21;
+  --soft: #1f242a;
+  --text: #e6e9ec;
+  --muted: #a9b1ba;
+  --faint: #78818b;
+  --line: #2a3037;
+  --line-strong: #444c55;
+  --accent: #8cb8e6;
+  --accent-soft: #1c2a38;
+  --ok: #8fc59c;
+  --ok-soft: #1c2a20;
+  --wip: #d9b465;
+  --bad: #ee8f80;
+  --bad-soft: #3a201c;
   color-scheme: dark;
 }
 
@@ -257,7 +258,7 @@ a.radek:hover .radek__nazev { text-decoration: underline; text-decoration-color:
 .btn { display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--font-sans); font-size: 0.85rem; padding: 0.5rem 0.95rem; border: 1px solid var(--text); border-radius: 0; background: transparent; color: var(--text); cursor: pointer; text-decoration: none; }
 .btn:hover { background: var(--soft); }
 .btn--hlavni { background: var(--text); color: var(--bg); }
-.btn--hlavni:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn--hlavni:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
 .btn--text { border-color: transparent; padding-inline: 0.2rem; color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 0.2em; }
 .btn--text:hover { background: none; color: var(--text); text-decoration-color: var(--accent); }
 .akce { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; margin: 1.75rem 0; }
@@ -345,8 +346,8 @@ a.radek:hover .radek__nazev { text-decoration: underline; text-decoration-color:
 @media print {
   /* :root:root — stejná specificita jako pravidla tmavého motivu, aby je tisk přebil */
   :root:root, :root[data-motiv] {
-    --bg: #fff; --surface: #fff; --soft: #f0eee8; --text: #000; --muted: #333; --faint: #555;
-    --line: #d6d1c6; --line-strong: #a9a294; --accent: #9b2d20; --ok-soft: #e4ece2; --bad-soft: #f3e5e0;
+    --bg: #fff; --surface: #fff; --soft: #eceeeb; --text: #000; --muted: #333; --faint: #555;
+    --line: #d8dcdc; --line-strong: #a9b0b5; --accent: #1f4e79; --ok-soft: #e2ede5; --bad-soft: #f5e3e0;
     color-scheme: light;
     font-size: 11pt;
   }

@@ -2,7 +2,7 @@
 title: Jak analytici ověřují analýzy vytvořené AI
 poradi: 4
 perex: Generativní AI dnes píše i datové analýzy. Jak lidé poznají, jestli je výsledek správný?
-autori: []
+autori: [Olha]
 stav: koncept
 ---
 

@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import MaterialLayout from '../../../layouts/MaterialLayout.astro';
-import { rimske, url } from '../../../lib/site';
+import { url } from '../../../lib/site';
 
 export const getStaticPaths = (async () => {
   const sondy = (await getCollection('sondy')).sort((a, b) => a.data.poradi - b.data.poradi);
@@ -29,7 +29,7 @@ const { Content } = await render(sonda);
   autori={sonda.data.autori}
   stav={sonda.data.stav}
   nadrazena={{ nazev: 'Sondy', href: url('material/sondy/') }}
-  oznaceni={`sonda ${rimske(sonda.data.poradi)}`}
+  oznaceni={`sonda ${sonda.data.poradi}`}
 >
   <div class="prose"><Content /></div>
 
@@ -37,7 +37,7 @@ const { Content } = await render(sonda);
     {
       predchozi ? (
         <a href={url(`material/sondy/${predchozi.id}/`)} rel="prev">
-          <span class="mono">← Sonda {rimske(predchozi.data.poradi)}</span>
+          <span class="mono">← Sonda {predchozi.data.poradi}</span>
           <span>{predchozi.data.title}</span>
         </a>
       ) : (
@@ -50,7 +50,7 @@ const { Content } = await render(sonda);
     {
       dalsi ? (
         <a href={url(`material/sondy/${dalsi.id}/`)} rel="next" class="pager__next">
-          <span class="mono">Sonda {rimske(dalsi.data.poradi)} →</span>
+          <span class="mono">Sonda {dalsi.data.poradi} →</span>
           <span>{dalsi.data.title}</span>
         </a>
       ) : (

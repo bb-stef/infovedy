@@ -15,4 +15,4 @@ Průběžný záznam práce. Každý člen týmu doplní, na čem pracoval.
 | David | Testové otázky |
 | Filip | Workshop |
 | Kamil | Rozbor zadání a portfolií z minulých let, návrh linky workshopu |
-| Olha | Sondy |
+| Olha Pereplotchykova (UČO 531555) | Sondy – výběr studií a texty všech pěti sond |

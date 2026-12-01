@@ -2,7 +2,7 @@
 title: Dojížďka a funkční zóny Brna
 poradi: 1
 perex: Jak se z pasivních dat mobilní sítě dá poznat, které části Brna jsou obytné, které centrální a které přechodové.
-autori: []
+autori: [Olha]
 stav: koncept
 ---
 
