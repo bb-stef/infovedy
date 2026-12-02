@@ -40,7 +40,7 @@ Jak to může dopadnout, ukazuje Google Flu Trends, se kterým pracujeme i ve wo
 
 ## Kritická studia dat
 
-Čtvrtý pohled se neptá, co se dá z dat zjistit, ale jakou mají data moc a na koho dopadají. Výchozím textem je článek danah boyd a Kate Crawford z roku 2012. Big data pro ně nejsou jen technologie a analýza, ale i *mytologie*: rozšířená víra, že velké soubory dat přinášejí vyšší formu poznání, která působí pravdivě, objektivně a přesně.[^boyd-def] Proti ní postavily šest provokací:[^boyd-provokace]
+Čtvrtý pohled se neptá, co se dá z dat zjistit, ale jakou mají data moc a na koho dopadají. Výchozím textem je článek danah boyd[^boyd-jmeno] a Kate Crawford z roku 2012. Big data pro ně nejsou jen technologie a analýza, ale i *mytologie*: rozšířená víra, že velké soubory dat přinášejí vyšší formu poznání, která působí pravdivě, objektivně a přesně.[^boyd-def] Proti ní postavily šest provokací:[^boyd-provokace]
 
 1. Big data mění definici poznání.
 2. Nároky na objektivitu a přesnost jsou zavádějící.
@@ -82,6 +82,8 @@ Na rozdíl od technického pohledu tu nejde o velikost dat, ale o to, jak jsou p
 [^salganik]: SALGANIK, Matthew J. *Bit by Bit: Social Research in the Digital Age*. Princeton: Princeton University Press, 2018, kap. 1.4, 2.2 a 2.3. Dostupné také z: <https://www.bitbybitbook.com>
 
 [^lazer2014]: LAZER, David; Ryan KENNEDY; Gary KING a Alessandro VESPIGNANI. The Parable of Google Flu: Traps in Big Data Analysis. *Science*. 2014, roč. 343, č. 6176, s. 1203–1205. DOI: [10.1126/science.1248506](https://doi.org/10.1126/science.1248506)
+
+[^boyd-jmeno]: Autorka své jméno záměrně píše malými písmeny. Proč, vysvětluje v textu: BOYD, danah. *on a name* [online]. Dostupné z: <https://www.danah.org/on-a-name/>
 
 [^boyd-def]: BOYD, danah a Kate CRAWFORD. Critical Questions for Big Data: Provocations for a cultural, technological, and scholarly phenomenon. *Information, Communication & Society*. 2012, roč. 15, č. 5, s. 662–679. DOI: [10.1080/1369118X.2012.678878](https://doi.org/10.1080/1369118X.2012.678878), s. 663.
 

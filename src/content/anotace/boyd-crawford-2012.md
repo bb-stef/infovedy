@@ -9,7 +9,7 @@ stav: hotovo
 
 ## Návaznost na téma
 
-Z tohoto článku vychází kritický pohled na big data, kterému se věnujeme v kapitole o přístupech. Otázky, které klade, se v našem materiálu objevují pořád dokola: znamená víc dat víc poznání, komu data patří a co se z nich ztrácí? Hargittai pak podrobněji rozebírá problém nereprezentativního vzorku a Dourish neprůhlednost algoritmů.
+Z článku danah boyd[^jmeno] a Kate Crawford vychází kritický pohled na big data, kterému se věnujeme v kapitole o přístupech. Otázky, které klade, se v našem materiálu objevují pořád dokola: znamená víc dat víc poznání, komu data patří a co se z nich ztrácí? Hargittai pak podrobněji rozebírá problém nereprezentativního vzorku a Dourish neprůhlednost algoritmů.
 
 ## Přínos
 
@@ -29,3 +29,5 @@ Nás článek zaujal hlavně tím, že místo velikosti dat řeší jejich kvali
 ## Percepce
 
 Článek patří k nejcitovanějším textům o big data vůbec: podle stránek vydavatele má přes 4 000 citací v databázi CrossRef a přes 240 000 zobrazení. Iliadis a Russo jej v úvodu ke speciálnímu číslu *Big Data & Society* označují za „klasický text“, z něhož vychází obor kritických studií dat. Citací z něj otevírá Kitchin svůj článek o epistemologii big data a odkazují na něj i Lazer a kol. v rozboru selhání Google Flu Trends.
+
+[^jmeno]: Autorka své jméno záměrně píše malými písmeny. Proč, vysvětluje v textu: BOYD, danah. *on a name* [online]. Dostupné z: <https://www.danah.org/on-a-name/>
