@@ -1,26 +1,242 @@
 [
   {
     "id": "q01",
-    "otazka": "Které tři vlastnosti tvořily původní model 3V?",
+    "otazka": "Které tvrzení nejlépe vystihuje pojem big data?",
     "moznosti": [
-      "Volume, Velocity, Variety",
-      "Volume, Value, Veracity",
-      "Velocity, Visibility, Validity",
-      "Variety, Variability, Verdict"
+      "Jde o všechny soubory uložené v cloudu.",
+      "Jde o data, která běžné nástroje nedokážou efektivně zpracovat vzhledem k jejich vlastnostem.",
+      "Jde výhradně o data ze sociálních sítí.",
+      "Jde o každý soubor přesahující jeden gigabajt."
     ],
-    "spravna": 0,
-    "vysvetleni": "Původní model tvořil objem, rychlost a různorodost; další V byla doplněna později. (Ukázková otázka – nahradit.)"
+    "spravna": 1,
+    "vysvetleni": "Big data nevymezuje pevná velikost ani zdroj, ale to, že je kvůli objemu, rychlosti a různorodosti běžné nástroje nezvládnou."
   },
   {
     "id": "q02",
-    "otazka": "Který z příkladů představuje polostrukturovaná data?",
+    "otazka": "Které charakteristiky tvoří původní model 3V?",
     "moznosti": [
-      "Výpůjční záznamy v knihovním systému",
-      "Soubor ve formátu JSON",
-      "Fotografie z mobilního telefonu",
-      "Volný text e-mailu"
+      "Volume, Velocity, Variety",
+      "Variety, Value, Verdict",
+      "Volume, Value, Validity",
+      "Velocity, Veracity, Visibility"
+    ],
+    "spravna": 0,
+    "vysvetleni": "Původní model tvořil objem, rychlost a různorodost. Další V přibyla až později."
+  },
+  {
+    "id": "q03",
+    "otazka": "Co v modelu V označuje Velocity?",
+    "moznosti": [
+      "Spolehlivost dat.",
+      "Finanční hodnotu dat.",
+      "Tempo vzniku, přenosu a zpracování dat.",
+      "Rozmanitost zdrojů dat."
+    ],
+    "spravna": 2,
+    "vysvetleni": "Velocity je rychlost, s jakou data vznikají, přenášejí se a analyzují. Hodnota je Value, rozmanitost Variety a spolehlivost Veracity."
+  },
+  {
+    "id": "q04",
+    "otazka": "Který příklad představuje polostrukturovaná data?",
+    "moznosti": [
+      "Zvuková nahrávka.",
+      "Fotografie bez popisu.",
+      "Tabulka s pevně stanovenými sloupci.",
+      "Dokument ve formátu JSON."
+    ],
+    "spravna": 3,
+    "vysvetleni": "JSON a XML mají organizační prvky, ale ne pevnou tabulkovou strukturu. Tabulka je strukturovaná, fotografie a zvuk nestrukturované."
+  },
+  {
+    "id": "q05",
+    "otazka": "Kdy je vhodné zpracování dat v reálném čase?",
+    "moznosti": [
+      "Při měsíčním souhrnu návštěvnosti.",
+      "Při okamžité detekci podezřelé platební transakce.",
+      "Při archivaci loňských výpůjček.",
+      "Při sestavování výroční statistiky knihovny."
     ],
     "spravna": 1,
-    "vysvetleni": "JSON a XML mají organizační prvky, ale ne pevnou tabulkovou strukturu. (Ukázková otázka – nahradit.)"
+    "vysvetleni": "Podezřelou platbu je třeba zachytit hned. Statistiky, souhrny a archivace počkají na dávkové zpracování."
+  },
+  {
+    "id": "q06",
+    "otazka": "Co vyjadřuje Veracity?",
+    "moznosti": [
+      "Kvalitu a důvěryhodnost dat.",
+      "Proměnlivost významu dat.",
+      "Objem uložených dat.",
+      "Rychlost přenosu dat."
+    ],
+    "spravna": 0,
+    "vysvetleni": "Veracity (věrohodnost) říká, nakolik jsou data přesná a spolehlivá."
+  },
+  {
+    "id": "q07",
+    "otazka": "Co v rozšířeném modelu V označuje Validity?",
+    "moznosti": [
+      "Ekonomickou využitelnost výsledků.",
+      "Množství příchozích dat.",
+      "Metodickou a statistickou správnost sběru a vyvozování závěrů.",
+      "Konečné rozhodnutí managementu."
+    ],
+    "spravna": 2,
+    "vysvetleni": "Validity je statistická a logická správnost sběru dat a inferenčních modelů. Konečné rozhodnutí vedení označuje Verdict."
+  },
+  {
+    "id": "q08",
+    "otazka": "Na jakou otázku se soustředí technický přístup k big data?",
+    "moznosti": [
+      "Kdo má morální právo data vlastnit?",
+      "Jak rozsáhlá a různorodá data efektivně zpracovat?",
+      "Jak data mění pojetí vědeckého poznání?",
+      "Jak data ovlivňují společenské nerovnosti?"
+    ],
+    "spravna": 1,
+    "vysvetleni": "Technický přístup řeší, co big data jsou a jak je uložit a zpracovat. Ostatní otázky kladou epistemologický a kritický přístup."
+  },
+  {
+    "id": "q09",
+    "otazka": "Které paradigma vědy označuje Jim Gray jako čtvrté?",
+    "moznosti": [
+      "Teoretické.",
+      "Experimentální.",
+      "Výpočetní.",
+      "Datově intenzivní."
+    ],
+    "spravna": 3,
+    "vysvetleni": "Po experimentální, teoretické a výpočetní vědě přichází podle Graye věda datově intenzivní."
+  },
+  {
+    "id": "q10",
+    "otazka": "Jakou roli má teorie ve vědě řízené daty podle Roba Kitchina?",
+    "moznosti": [
+      "Je potřebná výhradně při kvalitativním výzkumu.",
+      "Je nahrazena velikostí datového souboru.",
+      "Pomáhá formulovat hypotézy z dat, které se následně ověřují.",
+      "Používá se pouze při archivaci dat."
+    ],
+    "spravna": 2,
+    "vysvetleni": "Kitchin odmítá Andersonův „konec teorie“. Hypotézy vznikají z dat s oporou v existující teorii a pak se ověřují deduktivně."
+  },
+  {
+    "id": "q11",
+    "otazka": "Co zkoumají výpočetní sociální vědy pomocí big data?",
+    "moznosti": [
+      "Lidské chování a společenské procesy.",
+      "Výhradně fyzickou kapacitu datových úložišť.",
+      "Pouze formáty digitálních dokumentů.",
+      "Především rychlost počítačových procesorů."
+    ],
+    "spravna": 0,
+    "vysvetleni": "Výpočetní sociální vědy využívají digitální stopy ke zkoumání toho, jak se lidé a společnost chovají."
+  },
+  {
+    "id": "q12",
+    "otazka": "Co označuje Salganik pojmem readymades?",
+    "moznosti": [
+      "Data vytvořená podle zadání konkrétního výzkumu.",
+      "Data, která nelze opakovaně použít.",
+      "Uměle vygenerovaná testovací data.",
+      "Již existující data využitá pro nový výzkumný účel."
+    ],
+    "spravna": 3,
+    "vysvetleni": "Readymades jsou „nalezená“ data, která vznikla k jinému účelu a výzkumník je přepoužije. Data vytvořená pro konkrétní výzkum Salganik nazývá custommades."
+  },
+  {
+    "id": "q13",
+    "otazka": "Která vlastnost big data je podle Salganika pro výzkum problematická?",
+    "moznosti": [
+      "Nepřetržitý vznik dat.",
+      "Nereaktivní charakter sběru.",
+      "Nereprezentativnost dat.",
+      "Velký rozsah dat."
+    ],
+    "spravna": 2,
+    "vysvetleni": "Velký rozsah, nepřetržitý vznik a nereaktivnost Salganik řadí k výhodám. Nereprezentativnost patří mezi sedm slabin."
+  },
+  {
+    "id": "q14",
+    "otazka": "Co ukazuje případ Google Flu Trends?",
+    "moznosti": [
+      "Změny algoritmů a přeceňování dat mohou zkreslit odhady.",
+      "Velká data jsou použitelná jen v knihovnictví.",
+      "Tradiční sběr dat je při predikci vždy zbytečný.",
+      "Vyhledávání na internetu vždy přesně zachycuje zdravotní stav populace."
+    ],
+    "spravna": 0,
+    "vysvetleni": "Google Flu Trends výskyt chřipky výrazně nadhodnocoval, mimo jiné kvůli změnám vyhledávače a víře, že velká data nahradí tradiční sběr."
+  },
+  {
+    "id": "q15",
+    "otazka": "Které tvrzení odpovídá kritickému přístupu danah boyd a Kate Crawford?",
+    "moznosti": [
+      "Kontext dat je při analýze nepodstatný.",
+      "Velikost souboru automaticky zaručuje objektivitu.",
+      "Přístup k velkým datům je mezi institucemi rovnoměrný.",
+      "Veřejná dostupnost dat sama o sobě nezaručuje etickou přijatelnost jejich použití."
+    ],
+    "spravna": 3,
+    "vysvetleni": "Jde o pátou provokaci autorek. Zbylé možnosti jsou opakem toho, co tvrdí jejich druhá, čtvrtá a šestá provokace."
+  },
+  {
+    "id": "q16",
+    "otazka": "Proč nelze počet účtů na sociální síti automaticky ztotožnit s počtem lidí?",
+    "moznosti": [
+      "Sociální sítě neumožňují sběr dat.",
+      "Účty mohou být sdílené, duplicitní nebo automatizované.",
+      "Každý účet je vždy anonymní.",
+      "Každý člověk má právě jeden účet."
+    ],
+    "spravna": 1,
+    "vysvetleni": "boyd a Crawford upozorňují, že účty nejsou totéž co uživatelé a uživatelé nejsou totéž co všichni lidé."
+  },
+  {
+    "id": "q17",
+    "otazka": "Která činnost patří mezi hlavní oblasti využití big data v informační vědě podle Golub a Hanssona?",
+    "moznosti": [
+      "Kurátorství výzkumných dat.",
+      "Konstrukce datových center.",
+      "Výroba síťových prvků.",
+      "Vývoj operačních systémů."
+    ],
+    "spravna": 0,
+    "vysvetleni": "Golub a Hansson uvádějí tři oblasti: bibliometrii, sdílení dat a kurátorství dat."
+  },
+  {
+    "id": "q18",
+    "otazka": "Proč jsou podle Christine Borgman důležitá metadata?",
+    "moznosti": [
+      "Nahrazují samotná výzkumná data.",
+      "Odstraňují potřebu odborné interpretace.",
+      "Automaticky zajišťují anonymitu všech osob.",
+      "Usnadňují nalezení, sdílení a dlouhodobé uchování dat."
+    ],
+    "spravna": 3,
+    "vysvetleni": "Podle Borgman na metadatech do velké míry závisí, jestli se data dají najít, sdílet a uchovat."
+  },
+  {
+    "id": "q19",
+    "otazka": "Jaký problém ilustruje případ Street Bump v Bostonu?",
+    "moznosti": [
+      "Dávkové zpracování vždy ničí původní data.",
+      "Velká data nelze využívat v městské správě.",
+      "Některé skupiny obyvatel mohou být v datech nedostatečně zastoupeny.",
+      "Každý datový soubor musí obsahovat fotografie."
+    ],
+    "spravna": 2,
+    "vysvetleni": "Hlášení výmolů přicházela hlavně z bohatších čtvrtí, kde má víc lidí chytrý telefon. Chudší čtvrti v datech chyběly."
+  },
+  {
+    "id": "q20",
+    "otazka": "Jaké riziko ilustruje workshopový příklad aplikace Strava?",
+    "moznosti": [
+      "Datové soubory nelze vzájemně kombinovat.",
+      "Propojením dat lze odhalit informace nad rámec toho, co člověk zamýšlel sdílet.",
+      "Problémem je pouze nedostatek úložného prostoru.",
+      "Sportovní data nemají žádnou informační hodnotu."
+    ],
+    "spravna": 1,
+    "vysvetleni": "Každý voják sdílel jen svou trasu, ale mapa ze všech tras dohromady prozradila polohu vojenských základen."
   }
 ]
