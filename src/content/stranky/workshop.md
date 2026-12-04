@@ -9,7 +9,7 @@ osnova:
     popis: "Přistání účastníků (2 min) a otázka do kolečka: Jako jaký datový soubor se dnes cítíte? (3 min)"
   - minuty: 10
     nazev: Úvod
-    popis: "Brainstorming v Mentimetru – co si představíte, když se řekne big data (2 min). Reflexe odpovědí, doplnění a krátké vysvětlení (3 min). Model 3V: objem, rychlost a různorodost dat, doplněný o další V – variability, value, visibility, validity (5 min)."
+    popis: "Brainstorming v Mentimetru – co se vám vybaví, když se řekne big data (2 min). Rozbor výsledného word cloudu: co se objevuje nejčastěji a co chybí (3 min). Co jsou big data a proč neexistuje jedna definice (2 min). Model 3V – objem, rychlost a různorodost – a zmínka o dalších V: proměnlivosti (variability), hodnotě (value) a věrohodnosti (veracity), ke které se vrátíme ve druhé aktivitě (3 min)."
   - minuty: 10
     nazev: "Aktivita 1: Big data, nebo ne?"
     popis: "Dvojice nebo trojice nastavují v Mentimetru u osmi příkladů posuvník, nakolik jde podle nich o big data, a řídí se modelem 3V: od docházky v Excelu po kamery v MHD a dotazy na Googlu. Následuje diskuze o místech, kde se názory nejvíc rozcházejí. Aktivita ukazuje, že pevná hranice neexistuje – záleží na tom, jak se 3V namíchají a co chceme z dat zjistit."
