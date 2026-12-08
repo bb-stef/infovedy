@@ -97,6 +97,9 @@ h2 { font-size: 1.5rem; margin: 2.75rem 0 0.75rem; }
 h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
 
 .wrap { width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; }
+/* Stránky se souvislým textem bez postranního menu: jeden sloupec uprostřed. */
+.wrap--uzka { width: min(100% - 2.5rem, 42rem); }
+.wrap--uzka :is(.page-head, .prose, .program, .radky, .pracovni-poznamka, .upozorneni) { max-width: none; }
 
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;

@@ -11,13 +11,15 @@ interface Props {
   autori?: string[];
   stav?: Stav;
   nadrazena?: { nazev: string; href: string };
+  /** Úzký sloupec uprostřed pro souvislý text (workshop, úpravy). */
+  uzka?: boolean;
 }
 
-const { title, popis, oznaceni, autori = [], stav, nadrazena } = Astro.props;
+const { title, popis, oznaceni, autori = [], stav, nadrazena, uzka = false } = Astro.props;
 ---
 
 <BaseLayout title={title} description={popis}>
-  <div class="wrap" style="padding-top: 3rem">
+  <div class:list={['wrap', { 'wrap--uzka': uzka }]} style="padding-top: 3rem">
     <header class="page-head">
       {
         (nadrazena || oznaceni) && (

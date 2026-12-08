@@ -7,6 +7,6 @@ if (!entry) throw new Error('Chybí src/content/stranky/upravy.md');
 const { Content } = await render(entry);
 ---
 
-<StrankaLayout title={entry.data.title} popis={entry.data.popis} autori={entry.data.autori} stav={entry.data.stav}>
+<StrankaLayout title={entry.data.title} popis={entry.data.popis} autori={entry.data.autori} stav={entry.data.stav} uzka>
   <div class="prose"><Content /></div>
 </StrankaLayout>
