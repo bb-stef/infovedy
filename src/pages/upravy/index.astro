@@ -2,8 +2,8 @@
 import { getEntry, render } from 'astro:content';
 import StrankaLayout from '../../layouts/StrankaLayout.astro';
 
-const entry = await getEntry('stranky', 'verze');
-if (!entry) throw new Error('Chybí src/content/stranky/verze.md');
+const entry = await getEntry('stranky', 'upravy');
+if (!entry) throw new Error('Chybí src/content/stranky/upravy.md');
 const { Content } = await render(entry);
 ---
 

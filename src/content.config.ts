@@ -11,7 +11,7 @@ import { z } from 'astro/zod';
  */
 const stav = z.enum(['chybi', 'koncept', 'hotovo']).default('chybi');
 
-/** Samostatné textové stránky: kapitoly 1, 2, 4, 6, workshop, verze. */
+/** Samostatné textové stránky: kapitoly 1, 2, 4, 6, workshop, úpravy. */
 const stranky = defineCollection({
   loader: glob({ pattern: '[^_]*.md', base: './src/content/stranky' }),
   schema: z.object({

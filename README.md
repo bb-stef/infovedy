@@ -61,7 +61,7 @@ neukazují.
 | Workshop – osnova a cíle | `src/content/stranky/workshop.md` |
 | Workshop – hádanky | `src/content/hadanky/*.md` |
 | Workshop – kartičky | `src/data/karticky.json` |
-| Úpravy po zpětné vazbě | `src/content/stranky/verze.md` |
+| Úpravy po zpětné vazbě | `src/content/stranky/upravy.md` |
 | Odkaz na Mentimeter, termíny, tým | `src/lib/site.ts` |
 
 V hlavičce každého souboru (mezi `---`) se vyplňuje:

@@ -6,6 +6,9 @@ export default defineConfig({
   base: '/infovedy',
   output: 'static',
   trailingSlash: 'always',
+  redirects: {
+    '/verze/': '/infovedy/upravy/',
+  },
   markdown: {
     processor: satteri({
       features: {
