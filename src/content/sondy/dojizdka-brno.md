@@ -36,5 +36,5 @@ Původní i navazující studie ukázaly, že pasivní data mobilních operátor
 
 ## Zdroje
 
-- BOGOMOLOV, Y.; A. BELYI; O. MIKEŠ a S. SOBOLEVSKY. Urban Zoning Using Intraday Mobile Phone-Based Commuter Patterns in the City of Brno. In: GERVASI, O. a kol., ed. *Computational Science and Its Applications – ICCSA 2023*. Cham: Springer, 2023. Lecture Notes in Computer Science, sv. 13957. DOI: [10.1007/978-3-031-36808-0_35](https://doi.org/10.1007/978-3-031-36808-0_35)
-- BOGOMOLOV, Y.; A. BELYI a S. SOBOLEVSKY. Urban delineation through a prism of intraday commute patterns. *Frontiers in Big Data*. 2024, roč. 7, 1356116. DOI: [10.3389/fdata.2024.1356116](https://doi.org/10.3389/fdata.2024.1356116)
+- BOGOMOLOV, Y., A. BELYI, O. MIKEŠ a S. SOBOLEVSKY, 2023. Urban Zoning Using Intraday Mobile Phone-Based Commuter Patterns in the City of Brno. In: GERVASI, O. a kol., ed. *Computational Science and Its Applications – ICCSA 2023*. Cham: Springer. Lecture Notes in Computer Science, sv. 13957. DOI: [10.1007/978-3-031-36808-0_35](https://doi.org/10.1007/978-3-031-36808-0_35)
+- BOGOMOLOV, Y., A. BELYI a S. SOBOLEVSKY, 2024. Urban delineation through a prism of intraday commute patterns. *Frontiers in Big Data*. Roč. 7, 1356116. DOI: [10.3389/fdata.2024.1356116](https://doi.org/10.3389/fdata.2024.1356116)

@@ -34,4 +34,4 @@ Výzkumníci místo obvyklého dotazníkového šetření použili přístup zal
 
 ## Zdroje
 
-- CHAPEKIS, A.; A. LIEB; S. SHAH a A. SMITH. *What Web Browsing Data Tells Us About How AI Appears Online* [online]. Pew Research Center, 23. 5. 2025. Dostupné z: <https://www.pewresearch.org/data-labs/2025/05/23/what-web-browsing-data-tells-us-about-how-ai-appears-online/>
+- CHAPEKIS, A., A. LIEB, S. SHAH a A. SMITH, 2025. *What Web Browsing Data Tells Us About How AI Appears Online* [online]. Pew Research Center, 23. 5. 2025. Dostupné z: <https://www.pewresearch.org/data-labs/2025/05/23/what-web-browsing-data-tells-us-about-how-ai-appears-online/>

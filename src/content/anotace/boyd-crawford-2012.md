@@ -1,7 +1,7 @@
 ---
 title: Critical Questions for Big Data
 poradi: 1
-citace: "BOYD, danah a Kate CRAWFORD. Critical Questions for Big Data: Provocations for a cultural, technological, and scholarly phenomenon. Information, Communication & Society. 2012, roč. 15, č. 5, s. 662–679."
+citace: "BOYD, danah a Kate CRAWFORD, 2012. Critical Questions for Big Data: Provocations for a cultural, technological, and scholarly phenomenon. Information, Communication & Society. Roč. 15, č. 5, s. 662–679."
 odkaz: https://doi.org/10.1080/1369118X.2012.678878
 autori: [Barbora]
 stav: hotovo
@@ -28,6 +28,12 @@ Nás článek zaujal hlavně tím, že místo velikosti dat řeší jejich kvali
 
 ## Percepce
 
-Článek patří k nejcitovanějším textům o big data vůbec: podle stránek vydavatele má přes 4 000 citací v databázi CrossRef a přes 240 000 zobrazení. Iliadis a Russo jej v úvodu ke speciálnímu číslu *Big Data & Society* označují za „klasický text“, z něhož vychází obor kritických studií dat. Citací z něj otevírá Kitchin svůj článek o epistemologii big data a odkazují na něj i Lazer a kol. v rozboru selhání Google Flu Trends.
+Článek patří k nejcitovanějším textům o big data vůbec: podle stránek vydavatele má přes 4 000 citací v databázi CrossRef a přes 240 000 zobrazení. Iliadis a Russo (2016) jej v úvodu ke speciálnímu číslu *Big Data & Society* označují za „klasický text“, z něhož vychází obor kritických studií dat. Citací z něj otevírá Kitchin (2014) svůj článek o epistemologii big data a odkazují na něj i Lazer a kol. (2014) v rozboru selhání Google Flu Trends.
+
+## Použitá literatura
+
+- ILIADIS, Andrew a Federica RUSSO, 2016. Critical data studies: An introduction. *Big Data & Society*. Roč. 3, č. 2. DOI: [10.1177/2053951716674238](https://doi.org/10.1177/2053951716674238)
+- KITCHIN, Rob, 2014. Big Data, new epistemologies and paradigm shifts. *Big Data & Society*. Roč. 1, č. 1. DOI: [10.1177/2053951714528481](https://doi.org/10.1177/2053951714528481)
+- LAZER, David, Ryan KENNEDY, Gary KING a Alessandro VESPIGNANI, 2014. The Parable of Google Flu: Traps in Big Data Analysis. *Science*. Roč. 343, č. 6176, s. 1203–1205. DOI: [10.1126/science.1248506](https://doi.org/10.1126/science.1248506)
 
 [^jmeno]: Autorka své jméno záměrně píše malými písmeny. Proč, vysvětluje v textu: BOYD, danah. *on a name* [online]. Dostupné z: <https://www.danah.org/on-a-name/>

@@ -1,7 +1,7 @@
 ---
 title: Algorithms and their others
 poradi: 3
-citace: "DOURISH, Paul. Algorithms and their others: Algorithmic culture in context. Big Data & Society. 2016, roč. 3, č. 2."
+citace: "DOURISH, Paul, 2016. Algorithms and their others: Algorithmic culture in context. Big Data & Society. Roč. 3, č. 2."
 odkaz: https://doi.org/10.1177/2053951716665128
 autori: []
 stav: hotovo

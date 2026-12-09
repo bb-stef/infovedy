@@ -14,7 +14,7 @@ export default defineConfig({
       features: {
         gfm: {
           footnotes: {
-            label: 'Zdroje a poznámky',
+            label: 'Poznámky',
             backLabel: 'Zpět do textu k odkazu {reference}',
           },
         },

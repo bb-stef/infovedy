@@ -36,4 +36,4 @@ Studie kombinuje individuální data na mikroúrovni se čtvrtletními administr
 
 ## Zdroje
 
-- POSTEPSKA, A. a A. VOLOSHYNA. *The Effect of Ukrainian Refugees on the Local Labour Markets: The Case of Czechia*. IZA Discussion Paper č. 16965. Bonn: IZA, 2024. Dostupné z: <https://www.iza.org/publications/dp/16965/the-effect-of-ukrainian-refugees-on-the-local-labour-markets-the-case-of-czechia>
+- POSTEPSKA, A. a A. VOLOSHYNA, 2024. *The Effect of Ukrainian Refugees on the Local Labour Markets: The Case of Czechia*. IZA Discussion Paper č. 16965. Bonn: IZA. Dostupné z: <https://www.iza.org/publications/dp/16965/the-effect-of-ukrainian-refugees-on-the-local-labour-markets-the-case-of-czechia>

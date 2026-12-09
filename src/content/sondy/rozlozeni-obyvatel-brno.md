@@ -32,4 +32,4 @@ Navržená metoda umožňuje určit skutečná místa koncentrace lidí a jejich
 
 ## Zdroje
 
-- KUBÍČEK, Petr; Milan KONEČNÝ; Zdeněk STACHOŇ; Jie SHEN; Lukáš HERMAN; Tomáš ŘEZNÍK; Karel STANĚK; Radim ŠTAMPACH a Šimon LEITGEB. Population Distribution Modelling at Fine Spatio-temporal Scale Based on Mobile Phone Data. *International Journal of Digital Earth*. 2019, roč. 12, č. 11, s. 1319–1340. ISSN 1753-8947. DOI: [10.1080/17538947.2018.1548654](https://doi.org/10.1080/17538947.2018.1548654)
+- KUBÍČEK, Petr, Milan KONEČNÝ, Zdeněk STACHOŇ, Jie SHEN, Lukáš HERMAN, Tomáš ŘEZNÍK, Karel STANĚK, Radim ŠTAMPACH a Šimon LEITGEB, 2019. Population Distribution Modelling at Fine Spatio-temporal Scale Based on Mobile Phone Data. *International Journal of Digital Earth*. Roč. 12, č. 11, s. 1319–1340. ISSN 1753-8947. DOI: [10.1080/17538947.2018.1548654](https://doi.org/10.1080/17538947.2018.1548654)

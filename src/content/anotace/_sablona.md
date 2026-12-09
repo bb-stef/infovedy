@@ -3,7 +3,7 @@
 # např. dourish-2016.md, a vyplň. Soubory začínající "_" se na webu neukazují.
 title: Krátký název textu
 poradi: 1
-citace: "PŘÍJMENÍ, Jméno. Název. Časopis. Rok, roč., č., s. ISSN. DOI."
+citace: "PŘÍJMENÍ, Jméno, rok. Název. Časopis. Roč., č., s. ISSN. DOI."
 odkaz: https://doi.org/10.xxxx/xxxxx
 autori: [Kdo anotaci napsal]
 stav: koncept

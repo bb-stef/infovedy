@@ -16,7 +16,7 @@ Autoři vyvinuli prototyp webové aplikace, který se skládá ze tří hlavníc
 
 Aby omezili rušivé vlivy, použili autoři místo složitých vizuálních systémů známé a přístupné artefakty (standardní tabulky, takže účastníci nemuseli ovládat nové programy). Účastníci navíc nemohli AI posílat doplňující prompty – autoři tak mohli sledovat, jak člověk hotovému výstupu rozumí a jak ho analyzuje.
 
-Úlohy a datasety vycházely z benchmarku ARCADE (Yin a kol., 2022), tedy ze skutečných datasetů nahraných na platformu Kaggle a z analytických dotazů, které napsali skuteční výzkumníci.
+Úlohy a datasety vycházely z benchmarku ARCADE (Yin a kol. 2022), tedy ze skutečných datasetů nahraných na platformu Kaggle a z analytických dotazů, které napsali skuteční výzkumníci.
 
 Autoři provedli kvalitativní studii s 22 profesionálními analytiky, kteří řešili celkem 10 úloh založených na reálných datasetech. Většina úloh obsahovala chyby vygenerované AI – například v analýze letů AI chybně vyfiltrovala data a nesprávně spočítala počet letů. Dvě z deseti úloh chyby neobsahovaly, aby účastníci nevycházeli z předpokladu, že každá analýza je chybná.
 
@@ -32,4 +32,4 @@ Studie přináší několik doporučení pro datové analytiky i pro vývojáře
 
 ## Zdroje
 
-- GU, Ken; Ruoxi SHANG; Tim ALTHOFF; Chenglong WANG a Steven M. DRUCKER. How Do Analysts Understand and Verify AI-Assisted Data Analyses? In: *Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '24)*. New York: ACM, 2024. DOI: [10.1145/3613904.3642497](https://doi.org/10.1145/3613904.3642497)
+- GU, Ken, Ruoxi SHANG, Tim ALTHOFF, Chenglong WANG a Steven M. DRUCKER, 2024. How Do Analysts Understand and Verify AI-Assisted Data Analyses? In: *Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '24)*. New York: ACM. DOI: [10.1145/3613904.3642497](https://doi.org/10.1145/3613904.3642497)
