@@ -14,7 +14,7 @@ osnova:
     nazev: "Aktivita 1: Big data, nebo ne?"
     popis: "Dvojice nebo trojice nastavují v Mentimetru u osmi příkladů posuvník, nakolik jde podle nich o big data, a řídí se modelem 3V: od docházky v Excelu po kamery v MHD a dotazy na Googlu. Následuje diskuze o místech, kde se názory nejvíc rozcházejí. Aktivita ukazuje, že pevná hranice neexistuje – záleží na tom, jak se 3V namíchají a co chceme z dat zjistit."
   - minuty: 15
-    nazev: "Aktivita 2: Hodně dat = správná odpověď?"
+    nazev: "Aktivita 2: Hodně dat = big data?"
     popis: "Tři příběhy, u kterých se účastníci nejdřív sami zamyslí a pak hlasují, proč data vedla ke špatnému závěru (každý asi 4,5 min): Google Flu Trends (víc dat neznamená pravdu), Street Bump v Bostonu (kdo v datech chybí) a Strava (propojená data prozradí víc, než kdo sdílel)."
   - minuty: 5
     nazev: Závěr
@@ -31,7 +31,7 @@ Chceme, aby si odnesli tři věci: hranice big data není pevná, víc dat nezna
 
 - Workshop vedou Kamil, Adéla a Filip. Kamil zároveň obsluhuje Mentimeter.
 - Barbora je pozorovatelka a zapisovatelka a hlídá čas: zachytí reakce účastníků a zapíše, co nefungovalo, pro úpravy materiálu.
-- Celý workshop probíhá v Mentimetru, který zároveň slouží jako prezentace. Účastníci se připojí přes [menti.com/alzik6dpe6x8](https://www.menti.com/alzik6dpe6x8).
+- Celý workshop probíhá v Mentimetru, který zároveň slouží jako prezentace. Účastníci se připojí přes [menti.com/alkfh172gqpa](https://www.menti.com/alkfh172gqpa).
 - Prezentace z workshopu 11. prosince je ke stažení jako [PDF (5,6 MB)](../soubory/big-data-workshop-11-12-2026.pdf).
 - Účastníkům rozdáváme vytištěný tahák se 6V big data. Ke stažení je ve dvou verzích, se čtyřmi taháky na stránce A4: [bezpatkové písmo (PDF)](../soubory/6v-tahak-bezpatkovy.pdf) a [patkové písmo (PDF)](../soubory/6v-tahak-patkovy.pdf).
 - Pro případ, že čas zbude, máme v záloze další příklady: Literary Digest 1936, Avast a Brno2000.

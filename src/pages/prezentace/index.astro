@@ -1,0 +1,54 @@
+---
+import StrankaLayout from '../../layouts/StrankaLayout.astro';
+import { SITE, url } from '../../lib/site';
+---
+
+<StrankaLayout
+  uzka
+  title="Prezentace"
+  popis="Prezentace z workshopu 11. prosince 2026, odkaz do Mentimetru a tahák se 6V big data."
+  oznaceni="Workshop"
+>
+  <ol class="radky">
+    <li>
+      <a class="radek" href={url('soubory/big-data-workshop-11-12-2026.pdf')}>
+        <span class="radek__cislo">P</span>
+        <span>
+          <span class="radek__nazev">Prezentace z workshopu (PDF, 5,6 MB)</span>
+          <span class="radek__popis">Všechny slajdy z 11. prosince 2026, včetně zdrojů a rozšiřujícího čtení.</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="radek" href={SITE.mentimeterUrl}>
+        <span class="radek__cislo">M</span>
+        <span>
+          <span class="radek__nazev">Mentimeter</span>
+          <span class="radek__popis">Připojení k hlasování během workshopu: menti.com/alkfh172gqpa</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="radek" href={url('soubory/6v-tahak-bezpatkovy.pdf')}>
+        <span class="radek__cislo">6V</span>
+        <span>
+          <span class="radek__nazev">Tahák se 6V big data (PDF)</span>
+          <span class="radek__popis">Čtyři taháky na stránce A4 k vytištění, bezpatkové písmo.</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="radek" href={url('soubory/6v-tahak-patkovy.pdf')}>
+        <span class="radek__cislo">6V</span>
+        <span>
+          <span class="radek__nazev">Tahák se 6V big data (PDF)</span>
+          <span class="radek__popis">Stejný tahák v patkovém písmu.</span>
+        </span>
+      </a>
+    </li>
+  </ol>
+
+  <p style="margin-top: 2rem">
+    Podrobný program a aktivity najdete na stránce <a href={url('workshop/')}>Workshop</a>.
+  </p>
+</StrankaLayout>
