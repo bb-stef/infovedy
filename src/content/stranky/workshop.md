@@ -32,5 +32,7 @@ Chceme, aby si odnesli tři věci: hranice big data není pevná, víc dat nezna
 - Workshop vedou Kamil, Adéla a Filip. Kamil zároveň obsluhuje Mentimeter.
 - Barbora je pozorovatelka a zapisovatelka a hlídá čas: zachytí reakce účastníků a zapíše, co nefungovalo, pro úpravy materiálu.
 - Celý workshop probíhá v Mentimetru, který zároveň slouží jako prezentace. Účastníci se připojí přes [menti.com/alzik6dpe6x8](https://www.menti.com/alzik6dpe6x8).
+- Prezentace z workshopu 11. prosince je ke stažení jako [PDF (5,6 MB)](../soubory/big-data-workshop-11-12-2026.pdf).
+- Účastníkům rozdáváme vytištěný tahák se 6V big data. Ke stažení je ve dvou verzích, se čtyřmi taháky na stránce A4: [bezpatkové písmo (PDF)](../soubory/6v-tahak-bezpatkovy.pdf) a [patkové písmo (PDF)](../soubory/6v-tahak-patkovy.pdf).
 - Pro případ, že čas zbude, máme v záloze další příklady: Literary Digest 1936, Avast a Brno2000.
 - Termíny: 4. a 11. prosince 2026.
