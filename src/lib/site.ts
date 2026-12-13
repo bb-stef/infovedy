@@ -12,12 +12,11 @@ export const SITE = {
   predmet: 'ISKM01 Informační vědy',
   predmetKod: 'ISKM01',
   instituce: 'KISK FF MU',
-  instituceUrl: 'https://kisk.phil.muni.cz',
+  instituceUrl: 'https://kisk.phil.muni.cz/',
   semestr: 'podzim 2026',
   /** Odkaz pro účastníky na prezentaci v Mentimetru (verze 2). */
   mentimeterUrl: 'https://www.menti.com/alkfh172gqpa',
   terminyWorkshopu: ['4. 12. 2026', '11. 12. 2026'],
-  tym: ['Adéla Gajdicová', 'Barbora Štefkovič', 'Blanka Vintrová', 'David Juřík', 'Filip Trupl', 'Kamil Kaderka', 'Olha Pereplotchykova'],
 } as const;
 
 export const CILE = { sondy: 5, otazky: 20, anotaceMin: 5, anotaceMax: 7 } as const;

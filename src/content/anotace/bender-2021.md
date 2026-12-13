@@ -19,4 +19,4 @@ Plynulý text, který modely vytvářejí, lidé snadno zamění za porozumění
 
 ## Percepce
 
-Článek má zajímavý příběh přijetí: spor o něj vedl k odchodu Timnit Gebru z Googlu.
+Článek má zajímavý příběh přijetí: spor o něj vedl k odchodu Timnit Gebru z Googlu. Patří k nejcitovanějším textům o jazykových modelech: podle databáze Crossref má přes 7 000 citací (OpenAlex uvádí ještě víc, každá databáze pokrývá jiné zdroje) a počet citací každým rokem roste. Zhruba polovina citujících prací je podle OpenAlex z informatiky a asi čtvrtina ze sociálních věd.
