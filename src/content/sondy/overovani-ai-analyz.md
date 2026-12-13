@@ -2,7 +2,7 @@
 title: Jak analytici ověřují analýzy vytvořené AI
 poradi: 4
 perex: Generativní AI dnes píše i datové analýzy. Studie sledovala 22 analytiků při kontrole výsledků, ve kterých byly schválně chyby.
-autori: [Olha]
+autori: [Olha Pereplotchykova]
 stav: hotovo
 ---
 

@@ -15,7 +15,7 @@ stav: hotovo
 
 Autorky se ptají, zda jazykové modely nemohou být „příliš velké“. Pro nás je klíčové, že velikost dat nezaručuje jejich rozmanitost. Data z internetu nadreprezentují mladé muže z bohatých zemí a při automatickém „čištění“ se z nich navíc vytrácejí hlasy menšin, například stránky LGBTQ komunit. Modely tak přebírají a dál šíří předsudky obsažené v datech.
 
-Plynulý text, který modely vytvářejí, lidé snadno zamění za porozumění, přestože model jen skládá slova podle pravděpodobnosti – jako „stochastický papoušek“. Jako řešení autorky navrhují data pečlivě vybírat a dokumentovat a sbírat jich jen tolik, kolik se dá pořádně popsat. To je přímo parketa informační vědy.
+Plynulý text, který modely vytvářejí, lidé snadno zamění za porozumění, přestože model jen skládá slova podle pravděpodobnosti, jako „stochastický papoušek“. Jako řešení autorky navrhují data pečlivě vybírat a dokumentovat a sbírat jich jen tolik, kolik se dá pořádně popsat. To je přímo parketa informační vědy.
 
 ## Percepce
 

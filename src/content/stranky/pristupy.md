@@ -1,7 +1,7 @@
 ---
 title: Přehled literatury a základních přístupů
 popis: Jak se k big data přistupuje v různých oborech a jaká literatura téma formuje.
-autori: [Barbora]
+autori: [Barbora Štefkovič]
 stav: hotovo
 ---
 

@@ -3,7 +3,7 @@ title: In the Land of the Blind, the One-Eyed Man Is King
 poradi: 4
 citace: "WAARDENBURG, Lauren, Marleen HUYSMAN a Anastasia V. SERGEEVA, 2022. In the Land of the Blind, the One-Eyed Man Is King: Knowledge Brokerage in the Age of Learning Algorithms. Organization Science. Roč. 33, č. 1, s. 59–82."
 odkaz: https://doi.org/10.1287/orsc.2021.1544
-autori: [Barbora]
+autori: [Barbora Štefkovič]
 stav: hotovo
 ---
 
@@ -13,7 +13,7 @@ Text ukazuje, co se s výstupy analýzy big data děje, když se dostanou do ruk
 
 ## Přínos
 
-Nizozemská policie zavedla učící se algoritmus, který předpovídá, kde dojde k trestné činnosti. Autorky po dobu 31 měsíců etnograficky sledovaly skupinu zpravodajských důstojníků, kteří měli výstupy algoritmu „překládat“ policejnímu vedení , takže stáli mezi vývojáři strojového učení a lidmi, kteří podle predikcí rozhodovali. Jde o jeden z prvních empirických popisů práce takzvaných algoritmických zprostředkovatelů (*algorithmic brokers*).
+Nizozemská policie zavedla učící se algoritmus, který předpovídá, kde dojde k trestné činnosti. Autorky po dobu 31 měsíců etnograficky sledovaly skupinu zpravodajských důstojníků, kteří měli výstupy algoritmu „překládat“ policejnímu vedení, takže stáli mezi vývojáři strojového učení a lidmi, kteří podle predikcí rozhodovali. Jde o jeden z prvních empirických popisů práce takzvaných algoritmických zprostředkovatelů (*algorithmic brokers*).
 
 Zprostředkovatelé v průběhu času měnili způsob „překladu“ a jejich role sílila: od posla přes tlumočníka až po kurátora. Důvodem bylo, že strojovému učení nikdo pořádně nerozuměl a fungovalo jako černá skříňka. Nakonec se z nich stali „jednookí králové mezi slepými“: predikce algoritmu nahrazovali vlastním úsudkem.
 

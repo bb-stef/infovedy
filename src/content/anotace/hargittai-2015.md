@@ -3,20 +3,20 @@ title: Is Bigger Always Better?
 poradi: 2
 citace: "HARGITTAI, Eszter, 2015. Is Bigger Always Better? Potential Biases of Big Data Derived from Social Network Sites. The ANNALS of the American Academy of Political and Social Science. Roč. 659, č. 1, s. 63–76."
 odkaz: https://doi.org/10.1177/0002716215570866
-autori: [Barbora]
+autori: [Barbora Štefkovič]
 stav: hotovo
 ---
 
 ## Návaznost na téma
 
-Článek přímo odpovídá na otázku, která se táhne celým naším materiálem i workshopem: znamená víc dat automaticky lepší poznání? Sondy ukazují, co se z velkých dat dá zjistit. Hargittai se ptá, čí stopy v nich vlastně jsou. Navazuje na něj i hádanka o sociálních sítích ve workshopu.
+Článek přímo odpovídá na otázku, která se táhne celým naším materiálem i workshopem: znamená víc dat automaticky lepší poznání? Sondy ukazují, co se z velkých dat dá zjistit. Hargittai se ptá, čí stopy v nich vlastně jsou. Navazuje na něj i případ Street Bump ve workshopu.
 
 ## Přínos
 
-Mnoho výzkumů big data čerpá z jedné konkrétní služby, typicky ze sociální sítě, a ta pak slouží jako výběrový rámec. Hargittai na dotazníkových datech ukazuje, kdo jednotlivé sociální sítě používá – a že to není náhodný vzorek společnosti.
+Mnoho výzkumů big data čerpá z jedné konkrétní služby, typicky ze sociální sítě, a ta pak slouží jako výběrový rámec. Hargittai na dotazníkových datech ukazuje, kdo jednotlivé sociální sítě používá, a že to není náhodný vzorek společnosti.
 
 To, kterou síť člověk používá, a kde po něm tedy zůstávají stopy, ovlivňuje věk, gender, rasa a etnicita, socioekonomický status, zkušenosti s internetem i internetové dovednosti. Vzorky ze sociálních sítí jsou proto zkreslené a výsledky z nich nelze libovolně zobecňovat na celou populaci, ať je záznamů jakkoli mnoho. V závěru autorka ukazuje, jak mohou výzkumy big data tyto nedostatky řešit.
 
 ## Percepce
 
-Článek vzbudil pozornost hned po vydání: Northwestern University k němu vydala tiskovou zprávu s titulkem, že u big data není větší vždy lepší, a převzal ji i server Phys.org. V literatuře o datech ze sociálních sítí se na něj často odkazuje jako na doklad zkreslení těchto vzorků; počet citací se mezi databázemi liší (CrossMigration jich uvádí přes 180).
+Článek vzbudil pozornost hned po vydání: Northwestern University k němu vydala tiskovou zprávu s titulkem, že u big data není větší vždy lepší, a převzal ji i server Phys.org. V literatuře o datech ze sociálních sítí se na něj často odkazuje jako na doklad zkreslení těchto vzorků; počet citací se mezi databázemi liší (Crossref jich uvádí přes 180).

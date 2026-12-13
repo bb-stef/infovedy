@@ -1,7 +1,7 @@
 ---
 title: Workshop
 popis: 45minutová edukační jednotka o big data pro dvě další skupiny.
-autori: [Adéla, Kamil, Filip]
+autori: [Adéla Gajdicová, Kamil Kaderka, Filip Trupl]
 stav: koncept
 osnova:
   - minuty: 5
@@ -29,8 +29,8 @@ Chceme, aby si odnesli tři věci: hranice big data není pevná, víc dat nezna
 
 ## Organizace
 
-- Workshop vedou Kamil, Adéla a Filip. Kamil zároveň obsluhuje Mentimeter.
-- Barbora je pozorovatelka a zapisovatelka a hlídá čas: zachytí reakce účastníků a zapíše, co nefungovalo, pro úpravy materiálu.
+- Workshop vedou Kamil Kaderka, Adéla Gajdicová a Filip Trupl. Kamil Kaderka zároveň obsluhuje Mentimeter.
+- Barbora Štefkovič je pozorovatelka a zapisovatelka a hlídá čas: zachytí reakce účastníků a zapíše, co nefungovalo, pro úpravy materiálu.
 - Celý workshop probíhá v Mentimetru, který zároveň slouží jako prezentace. Účastníci se připojí přes [menti.com/alkfh172gqpa](https://www.menti.com/alkfh172gqpa).
 - Prezentace z workshopu 11. prosince je ke stažení jako [PDF (5,6 MB)](../soubory/big-data-workshop-11-12-2026.pdf).
 - Účastníkům rozdáváme vytištěný tahák se 6V big data. Ke stažení je ve dvou verzích, se čtyřmi taháky na stránce A4: [bezpatkové písmo (PDF)](../soubory/6v-tahak-bezpatkovy.pdf) a [patkové písmo (PDF)](../soubory/6v-tahak-patkovy.pdf).

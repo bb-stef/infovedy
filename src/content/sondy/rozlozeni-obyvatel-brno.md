@@ -2,7 +2,7 @@
 title: Kolik lidí je právě v centru Brna
 poradi: 5
 perex: Podle mobilních dat je v centru Brna během dne víc lidí, než ukazuje sčítání lidu.
-autori: [Olha]
+autori: [Olha Pereplotchykova]
 stav: hotovo
 ---
 
