@@ -1,8 +1,8 @@
 ---
 title: Úpravy po zpětné vazbě
 popis: Co jsme na základě hodnocení účastníků změnili na workshopu a v materiálu.
-autori: [Barbora]
-stav: koncept
+autori: [Barbora Štefkovič]
+stav: hotovo
 ---
 
 ## 1. kolo: workshop 4. prosince
@@ -30,4 +30,24 @@ Jedna hodnotitelka naopak navrhovala méně otázek, protože víc přemýšlela
 
 ## 2. kolo: workshop 11. prosince
 
-*Doplnit po workshopu 11. 12.*
+Na druhém workshopu byla skupina, která zpracovává téma IS a jejich architektura. Máme od ní tři vyplněné hodnoticí archy.
+
+### Co fungovalo
+
+- **Atmosféra.** Podle všech tří archů byla od začátku příjemná a účastníci měli pocit, že se mohou ptát na cokoliv a vyjadřovat se volně. Jeden arch dodává, že i když nás bylo víc než jich, necítili se nepříjemně.
+- **Praktické příklady a interaktivita.** Ocenili přirozený výklad s množstvím příkladů, interaktivní slidy v Mentimetru, při kterých měli vysvětlovat své názory, vytištěný materiál a skupinovou práci na konkrétních případech, kde data nefungovala tak, jak se čekalo. Jeden arch jmenuje Stravu, Google Flu Trends a Street Bump, na kterém je podle něj dobře vidět, že výzkum musí myslet i na ty, kdo se do podobných systémů zapojit nemohou.
+- **Brno2000.** Zmínily ho všechny tři archy a jeden z nich píše, že stránku ukáže žákům při výuce informatiky.
+- **Srozumitelnost.** Jeden arch hodnotí srozumitelnost i zapojení skupiny 10/10, další píše, že prezentace nebyla zahlcující a složité pojmy jsme vysvětlili velmi srozumitelně.
+- **Web s materiálem.** Jeden arch ocenil, že jsme na konci představili web s materiálem a testem.
+- **Co si odnesli.** Hlavně co big data jsou a nejsou a jak je rozpoznat podle 3V, případně 6V. Ve dvou arších se objevilo odhalování podvodů s platebními kartami a jeden arch si chce víc ověřovat, co o něm aplikace zaznamenávají (zmiňuje příklady Avastu a Stravy).
+- **Cíle.** Třetí arch cíl popisuje jako naučit je základní informace o big data co nejzábavnější formou a píše, že se to povedlo „na 110 %“.
+
+### Co nám vytkli a jak na to reagujeme
+
+- **Role v týmu.** Dva archy zmiňují, že nebylo jasné, kdo z nás má jakou roli a kdo kdy mluví. Střídání mluvčích bylo občas matoucí a podle jednoho archu by se mohli představit i ti, kdo neprezentovali, a říct, co ve skupině dělali. Tuto výtku jsme slyšeli už v prvním kole. Na druhém workshopu jsme v úvodu řekli, že část týmu připravila teoretický materiál a část vede workshop, do detailů jsme ale kvůli času nešli. Kdo co dělal, je podrobně rozepsané na webu, který účastníci dostali, a proto nám nepřišlo nutné to rozebírat i na workshopu.
+- **Málo času na Brno2000.** Zkoušet si aplikaci a zároveň sledovat pokračující výklad bylo náročné. Že je Brno2000 návykové, s tím souhlasíme, sami bychom tam dokázali trávit spoustu času.
+- **Datová centra.** Dva archy by uvítaly informace o tom, jak se big data sbírají a ukládají a jak fungují datová centra. Popravdě nás vůbec nenapadlo je v rámci tématu nějak řešit, ale určitě by stálo za to podívat se na ně, i v souvislosti s AI.
+- **Náhlé otázky.** Jeden arch by chtěl méně nečekaných otázek přímo na účastníky, protože ne každý chce odpovídat. Při naší početní převaze působily otázky na právě probírané téma svazujícím dojmem a lépe fungovaly otázky, nad kterými se dalo přemýšlet společně. Je pravda, že nás tam bylo víc, navíc ne všichni v roli přednášejících, a jich jen tři. Skupina na minulém workshopu se ale tolik aktivně nezapojovala, tahle nová byla mnohem aktivnější, i když menší.
+- **Cíle.** Jeden arch píše, že přesné cíle podle něj nezazněly, a odhaduje je jako představení definice big data a jejich rozpoznání. Podle druhého bylo cílem naučit je big data definovat a zařadit.
+
+Třetí arch žádnou výtku neuvádí a doporučuje držet se stejného stylu workshopu.
