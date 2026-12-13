@@ -228,6 +228,20 @@ a.radek:hover .radek__nazev { text-decoration: underline; text-decoration-color:
 /* ---------- Anotace ---------- */
 .anotace { border-top: 1px solid var(--text); padding-top: 1.1rem; margin-top: 2.5rem; max-width: var(--prose); }
 .anotace h3 { margin: 0.15rem 0 0.5rem; font-size: 1.3rem; }
+/* Obsah dlouhé stránky (Literatura) a šipky zpět k němu */
+.obsah-stranky { max-width: var(--prose); margin: 0 0 1rem; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); }
+.obsah-stranky__nadpis { margin: 0 0 0.5rem; font-family: var(--font-sans); font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); }
+.obsah-stranky ol { margin: 0; padding-left: 1.4rem; }
+.obsah-stranky li { margin: 0.2rem 0; }
+.obsah-stranky li::marker { font-family: var(--font-sans); font-size: 0.85em; color: var(--faint); }
+.obsah-stranky__seznam { list-style: none; margin-top: 0.6rem !important; margin-left: -1.4rem; padding-top: 0.6rem; border-top: 1px solid var(--line); }
+.obsah-stranky a { text-decoration-color: var(--line-strong); }
+.obsah-stranky a:hover { text-decoration-color: var(--accent); }
+.nadpis-s-navratem { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.navrat { flex: none; font-family: var(--font-sans); font-size: 0.9rem; font-weight: 400; line-height: 1; padding: 0.25rem 0.45rem; color: var(--faint); text-decoration: none; border: 1px solid transparent; border-radius: 999px; }
+.navrat:hover, .navrat:focus-visible { color: var(--accent); border-color: var(--line-strong); }
+.anotace, #seznam-literatury, #obsah-stranky { scroll-margin-top: 1.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 .anotace__citace { font-size: 0.9rem; color: var(--muted); margin: 0 0 1.1rem; padding-left: 1.5rem; text-indent: -1.5rem; overflow-wrap: anywhere; }
 .anotace .prose h2 { font-size: 1rem; font-style: italic; font-weight: 400; color: var(--accent); margin: 1.2rem 0 0.25rem; }
 
@@ -333,7 +347,7 @@ a.radek:hover .radek__nazev { text-decoration: underline; text-decoration-color:
     color-scheme: light;
     font-size: 11pt;
   }
-  .site-header, .site-footer, .material__aside, .material__toc-mobile, .pager, .akce, .skip-link, .no-print, .jen-pracovni { display: none !important; }
+  .navrat, .site-header, .site-footer, .material__aside, .material__toc-mobile, .pager, .akce, .skip-link, .no-print, .jen-pracovni { display: none !important; }
   .material { display: block; padding: 0; }
   .otazka, .hadanka, .anotace { break-inside: avoid; }
   .karticky { grid-template-columns: repeat(2, 1fr); gap: 0.5cm; }

@@ -21,12 +21,26 @@ const anotace = await Promise.all(
           </p>
         </div>
       ) : (
-        anotace.map(({ data, Content }) => (
-          <article class="anotace">
-            <p class="label">
-              {data.poradi}. text
-            </p>
-            <h3>{data.title}</h3>
+        <>
+        <nav class="obsah-stranky" id="obsah-stranky" aria-labelledby="obsah-stranky-nadpis">
+          <p class="obsah-stranky__nadpis" id="obsah-stranky-nadpis">Obsah stránky</p>
+          <ol>
+            {anotace.map(({ id, data }) => (
+              <li>
+                <a href={`#anotace-${id}`}>{data.title}</a>
+              </li>
+            ))}
+            <li class="obsah-stranky__seznam">
+              <a href="#seznam-literatury">Seznam použité literatury</a>
+            </li>
+          </ol>
+        </nav>
+        {anotace.map(({ id, data, Content }) => (
+          <article class="anotace" id={`anotace-${id}`}>
+            <h3 class="nadpis-s-navratem">
+              <span>{data.poradi}. {data.title}</span>
+              <a class="navrat" href="#obsah-stranky" aria-label="Zpět na obsah stránky" title="Zpět na obsah">↑</a>
+            </h3>
             <p class="anotace__citace">
               {data.citace} {data.odkaz && <a href={data.odkaz}>{data.odkaz}</a>}
             </p>
@@ -35,9 +49,13 @@ const anotace = await Promise.all(
               <Content />
             </div>
           </article>
-        ))
+        ))}
+        </>
       )
     }
-    <h2 style="margin-top: 3.5rem">Seznam použité literatury</h2>
+    <h2 class="nadpis-s-navratem" id="seznam-literatury" style="margin-top: 3.5rem">
+      <span>Seznam použité literatury</span>
+      {anotace.length > 0 && <a class="navrat" href="#obsah-stranky" aria-label="Zpět na obsah stránky" title="Zpět na obsah">↑</a>}
+    </h2>
   </section>
 </StrankaMaterialu>

@@ -77,5 +77,18 @@ const nav = [
         </span>
       </div>
     </footer>
+    <script is:inline define:vars={{ base: import.meta.env.BASE_URL }}>
+      // Odkazy mimo náš projekt (jiný web nebo jiná cesta než /infovedy/) otevírá v novém okně.
+      var koren = location.origin + base.replace(/\/?$/, '/');
+      document.querySelectorAll('a[href]').forEach(function (a) {
+        if (!/^https?:/.test(a.href) || a.href.indexOf(koren) === 0) return;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        var pozn = document.createElement('span');
+        pozn.className = 'sr-only';
+        pozn.textContent = ' (otevře se v novém okně)';
+        a.appendChild(pozn);
+      });
+    </script>
   </body>
 </html>

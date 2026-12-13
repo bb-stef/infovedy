@@ -21,4 +21,4 @@ Pro nás je článek užitečný hlavně tím, že velikost dat bere jako relati
 
 ## Percepce
 
-Jde o krátký přehledový článek a ve srovnání s ostatními anotovanými texty je citovaný málo: databáze OpenAlex u něj eviduje 31 citací, zhruba tři až sedm ročně. Cituje ho hlavně literatura o knihovnách a správě výzkumných dat, například systematická rešerše Big Data: Opportunities and Challenges in Libraries (College & Research Libraries, 2021) nebo článek Big data curation framework (Journal of Information Science, 2022).
+Jde o krátký přehledový článek a ve srovnání s ostatními anotovanými texty je citovaný málo, databáze OpenAlex u něj eviduje 31 citací, hlavně z literatury o knihovnách a správě výzkumných dat.
