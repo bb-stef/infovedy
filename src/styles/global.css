@@ -199,10 +199,14 @@ body:has(.titul) .site-footer__inner { padding-block: 0.9rem 1.1rem; }
 .prose .data-footnote-backref { text-decoration: none; color: var(--faint); }
 /* Seznam literatury / zdrojů na konci stránky: rozbalovací blok (harvardský styl, abecedně, s předsazeným řádkem). */
 .prose .zdroje-blok { margin-top: 3.5rem; padding-top: 0.9rem; border-top: 1px solid var(--line-strong); }
-.prose .zdroje-blok summary { cursor: pointer; display: inline-block; list-style: none; font-size: 1rem; font-style: italic; color: var(--accent); }
+.prose .zdroje-blok summary { cursor: pointer; display: inline-flex; align-items: center; gap: 0.6rem; list-style: none; font-size: 1rem; font-style: italic; color: var(--accent); }
 .prose .zdroje-blok summary::-webkit-details-marker { display: none; }
-.prose .zdroje-blok summary::after { content: " ↓"; font-style: normal; }
-.prose .zdroje-blok[open] summary::after { content: " ↑"; }
+/* Šipka vlevo (›), po rozbalení se otočí dolů; vpravo malý pokyn „zobrazit“ / „skrýt“. */
+.prose .zdroje-blok summary::before { content: ""; width: 0.45em; height: 0.45em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(-45deg); transition: transform 0.15s ease; }
+.prose .zdroje-blok[open] summary::before { transform: rotate(45deg) translate(-0.1em, -0.1em); }
+.prose .zdroje-blok summary::after { content: "zobrazit"; font-family: var(--font-sans); font-style: normal; font-size: 0.72rem; letter-spacing: 0.02em; color: var(--muted); padding: 0.1rem 0.5rem; border: 1px solid var(--line-strong); border-radius: 999px; }
+.prose .zdroje-blok[open] summary::after { content: "skrýt"; }
+.prose .zdroje-blok summary:hover::after { color: var(--text); border-color: var(--accent); }
 .prose .zdroje-blok summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .prose .zdroje-blok ul { list-style: none; padding-left: 1.5rem; margin-top: 0.9rem; font-size: 0.86rem; color: var(--muted); hyphens: manual; }
 .prose .zdroje-blok ul li { text-indent: -1.5rem; margin-bottom: 0.55rem; overflow-wrap: anywhere; }

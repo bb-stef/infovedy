@@ -5,11 +5,13 @@ import StavBadge from '../../../components/StavBadge.astro';
 import { url } from '../../../lib/site';
 
 const sondy = (await getCollection('sondy')).sort((a, b) => a.data.poradi - b.data.poradi);
+const autori = [...new Set(sondy.flatMap((s) => s.data.autori))];
 ---
 
 <MaterialLayout
   cislo="03"
   title="Sondy"
+  autori={autori}
   popis="Co se v tématu big data zkoumá nebo aplikačně řeší a jak. Každá sonda odpovídá na stejné otázky: co se zkoumá, jakými daty a metodou, co z toho plyne a v čem je studie přínosná. Dvě sondy pracují s mobilními daty z Brna, každá z jiné strany: první sleduje, kam lidé dojíždějí, druhá, kolik lidí je v danou chvíli na jednom místě."
 >
   <ol class="radky">
@@ -23,7 +25,6 @@ const sondy = (await getCollection('sondy')).sort((a, b) => a.data.poradi - b.da
               {s.data.perex && <span class="radek__popis">{s.data.perex}</span>}
             </span>
             <span class="radek__meta">
-              {s.data.autori.length > 0 && <span>{s.data.autori.join(', ')}</span>}
               <StavBadge stav={s.data.stav} />
             </span>
           </a>
