@@ -30,6 +30,9 @@ Způsob ověřování souvisel s dosavadní praxí účastníků. Analytici zvyk
 
 Studie přináší několik doporučení pro datové analytiky i pro vývojáře AI nástrojů. Analytici by mohli rozvíjet svou datovou gramotnost, aktivně používat rychlé kontroly (*sanity checks*) a umět rozlišit, co vygenerovala AI a co deterministický nástroj. Vývojáři by mohli lépe propojovat kód s konkrétními daty v tabulkách, učit AI jasně označovat předpoklady o datech, přidávat do rozhraní automatické kontrolní mechanismy, jako jsou testovací scénáře, a nabízet převod kódu do srozumitelnější podoby.
 
-## Zdroje
+<details class="zdroje-blok">
+<summary>Zdroje</summary>
 
 - GU, Ken, Ruoxi SHANG, Tim ALTHOFF, Chenglong WANG a Steven M. DRUCKER, 2024. How Do Analysts Understand and Verify AI-Assisted Data Analyses? In: *Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '24)*. New York: ACM. DOI: [10.1145/3613904.3642497](https://doi.org/10.1145/3613904.3642497)
+
+</details>

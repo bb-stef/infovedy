@@ -76,7 +76,8 @@ Konkrétní příklady obou směrů ukazujeme v kapitole Sondy, různé pohledy 
 
 *Doplnit vymezení subtémat.*
 
-## Použitá literatura
+<details class="zdroje-blok">
+<summary>Použitá literatura</summary>
 
 - BUYYA, Rajkumar, Rodrigo N. CALHEIROS a Amir Vahid DASTJERDI, ed., 2016. *Big Data: Principles and Paradigms*. Elsevier. ISBN 978-0-12-805394-2.
 - CAPPA, Francesco, Raffaele ORIANI, Enzo PERUFFO a Ian MCCARTHY, 2021. Big Data for Creating and Capturing Value in the Digitalized Environment: Unpacking the Effects of Volume, Variety, and Veracity on Firm Performance. *Journal of Product Innovation Management*. Roč. 38, č. 1, s. 49–67. DOI: [10.1111/jpim.12545](https://doi.org/10.1111/jpim.12545)
@@ -87,3 +88,5 @@ Konkrétní příklady obou směrů ukazujeme v kapitole Sondy, různé pohledy 
 - MCAFEE, Andrew a Erik BRYNJOLFSSON, 2012. Big data: the management revolution. *Harvard Business Review*. Roč. 90, č. 10, s. 60–66, 68, 128. ISSN 0017-8012.
 - NIST BIG DATA PUBLIC WORKING GROUP DEFINITIONS AND TAXONOMIES SUBGROUP, 2015. *NIST Big Data Interoperability Framework: Volume 1, Definitions*. National Institute of Standards and Technology. DOI: [10.6028/NIST.SP.1500-1](https://doi.org/10.6028/NIST.SP.1500-1)
 - WU, C., R. BUYYA a K. RAMAMOHANARAO, 2016. Chapter 1 – Big Data Analytics = Machine Learning + Cloud Computing. In: BUYYA, Rajkumar, Rodrigo N. CALHEIROS a Amir Vahid DASTJERDI, ed. *Big Data: Principles and Paradigms*. Elsevier, s. 3–38. ISBN 978-0-12-809346-7. DOI: [10.1016/B978-0-12-805394-2.00001-5](https://doi.org/10.1016/B978-0-12-805394-2.00001-5)
+
+</details>

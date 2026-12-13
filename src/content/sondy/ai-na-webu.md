@@ -32,6 +32,9 @@ Model fungoval docela dobře. Ze 100 stránek, které byly věnovány AI, jich s
 
 Výzkumníci místo obvyklého dotazníkového šetření použili přístup založený na analýze big data – sledování 2,5 milionu návštěv webových stránek. K analýze natrénovali klasifikační model, který dokázal automaticky vyhodnotit, zda se o AI na stránce píše podstatně, nebo jen okrajově.
 
-## Zdroje
+<details class="zdroje-blok">
+<summary>Zdroje</summary>
 
 - CHAPEKIS, A., A. LIEB, S. SHAH a A. SMITH, 2025. *What Web Browsing Data Tells Us About How AI Appears Online* [online]. Pew Research Center, 23. 5. 2025. Dostupné z: <https://www.pewresearch.org/data-labs/2025/05/23/what-web-browsing-data-tells-us-about-how-ai-appears-online/>
+
+</details>

@@ -39,48 +39,6 @@
   text-rendering: optimizeLegibility;
 }
 
-/* Tmavý motiv: podle systému (bez uložené volby), nebo zvolený ručně.
-   Hodnoty jsou v obou blocích stejné — při úpravě měňte oba. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-motiv="svetly"]) {
-    --bg: #121519;
-    --surface: #181c21;
-    --soft: #1f242a;
-    --text: #e6e9ec;
-    --muted: #a9b1ba;
-    --faint: #78818b;
-    --line: #2a3037;
-    --line-strong: #444c55;
-    --accent: #8cb8e6;
-    --accent-soft: #1c2a38;
-    --ok: #8fc59c;
-    --ok-soft: #1c2a20;
-    --wip: #d9b465;
-    --bad: #ee8f80;
-    --bad-soft: #3a201c;
-    color-scheme: dark;
-  }
-}
-
-:root[data-motiv="tmavy"] {
-  --bg: #121519;
-  --surface: #181c21;
-  --soft: #1f242a;
-  --text: #e6e9ec;
-  --muted: #a9b1ba;
-  --faint: #78818b;
-  --line: #2a3037;
-  --line-strong: #444c55;
-  --accent: #8cb8e6;
-  --accent-soft: #1c2a38;
-  --ok: #8fc59c;
-  --ok-soft: #1c2a20;
-  --wip: #d9b465;
-  --bad: #ee8f80;
-  --bad-soft: #3a201c;
-  color-scheme: dark;
-}
-
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; outline: none; }
@@ -136,13 +94,6 @@ h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
 .site-nav a:hover { color: var(--text); }
 .site-nav a[aria-current="page"] { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
 
-/* Přepínač barevného motivu: textová volba (bez JS skrytý) */
-.motiv { display: none; gap: 0.15rem; font-size: 0.75rem; color: var(--faint); }
-.js .motiv { display: inline-flex; align-items: baseline; }
-.motiv__volba { font: inherit; padding: 0 0.15rem; border: 0; background: none; color: var(--faint); cursor: pointer; }
-.motiv__volba + .motiv__volba::before { content: "/"; margin-right: 0.3rem; color: var(--line-strong); }
-.motiv__volba:hover { color: var(--text); }
-.motiv__volba[aria-pressed="true"] { color: var(--text); }
 
 .site-footer { margin-top: 5rem; font-family: var(--font-sans); font-size: 0.78rem; color: var(--faint); }
 .site-footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1.1rem 2rem; border-top: 1px solid var(--line); }
@@ -246,10 +197,15 @@ body:has(.titul) .site-footer__inner { padding-block: 0.9rem 1.1rem; }
 .prose .footnotes li { margin-bottom: 0.55rem; overflow-wrap: anywhere; }
 .prose .footnotes li::marker { font-family: var(--font-sans); font-size: 0.8em; color: var(--faint); }
 .prose .data-footnote-backref { text-decoration: none; color: var(--faint); }
-/* Seznam literatury na konci kapitoly (harvardský styl): abecedně, bez odrážek, s předsazeným řádkem. */
-.prose h2[id="použitá-literatura"] { margin-top: 3.5rem; padding-top: 0.9rem; border-top: 1px solid var(--line-strong); font-size: 1rem; font-style: italic; font-weight: 400; color: var(--accent); }
-.prose h2[id="použitá-literatura"] + ul { list-style: none; padding-left: 1.5rem; font-size: 0.86rem; color: var(--muted); hyphens: manual; }
-.prose h2[id="použitá-literatura"] + ul li { text-indent: -1.5rem; margin-bottom: 0.55rem; overflow-wrap: anywhere; }
+/* Seznam literatury / zdrojů na konci stránky: rozbalovací blok (harvardský styl, abecedně, s předsazeným řádkem). */
+.prose .zdroje-blok { margin-top: 3.5rem; padding-top: 0.9rem; border-top: 1px solid var(--line-strong); }
+.prose .zdroje-blok summary { cursor: pointer; display: inline-block; list-style: none; font-size: 1rem; font-style: italic; color: var(--accent); }
+.prose .zdroje-blok summary::-webkit-details-marker { display: none; }
+.prose .zdroje-blok summary::after { content: " ↓"; font-style: normal; }
+.prose .zdroje-blok[open] summary::after { content: " ↑"; }
+.prose .zdroje-blok summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.prose .zdroje-blok ul { list-style: none; padding-left: 1.5rem; margin-top: 0.9rem; font-size: 0.86rem; color: var(--muted); hyphens: manual; }
+.prose .zdroje-blok ul li { text-indent: -1.5rem; margin-bottom: 0.55rem; overflow-wrap: anywhere; }
 
 /* ---------- Řádkové seznamy (sondy, aktivity) ---------- */
 .radky { list-style: none; margin: 0; padding: 0; max-width: 44rem; border-top: 1px solid var(--text); }
@@ -366,8 +322,8 @@ a.radek:hover .radek__nazev { text-decoration: underline; text-decoration-color:
 
 /* ---------- Tisk ---------- */
 @media print {
-  /* :root:root — stejná specificita jako pravidla tmavého motivu, aby je tisk přebil */
-  :root:root, :root[data-motiv] {
+  .zdroje-blok > :not(summary) { display: block !important; }
+  :root {
     --bg: #fff; --surface: #fff; --soft: #eceeeb; --text: #000; --muted: #333; --faint: #555;
     --line: #d8dcdc; --line-strong: #a9b0b5; --accent: #1f4e79; --ok-soft: #e2ede5; --bad-soft: #f5e3e0;
     color-scheme: light;

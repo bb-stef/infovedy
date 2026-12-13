@@ -18,6 +18,9 @@ stav: chybi
 
 *Doplnit.*
 
-## Zdroje
+<details class="zdroje-blok">
+<summary>Zdroje</summary>
 
 *Doplnit.*
+
+</details>

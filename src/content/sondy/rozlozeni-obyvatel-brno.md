@@ -30,6 +30,9 @@ Ukázalo se také, že během dne nastává několik špiček, dopoledne i odpol
 
 Navržená metoda umožňuje určit skutečná místa koncentrace lidí a jejich proměny v čase ve významných částech města. Studie ukázala, že mobilní data lze využít při plánování postupů pro případ krizové situace.
 
-## Zdroje
+<details class="zdroje-blok">
+<summary>Zdroje</summary>
 
 - KUBÍČEK, Petr, Milan KONEČNÝ, Zdeněk STACHOŇ, Jie SHEN, Lukáš HERMAN, Tomáš ŘEZNÍK, Karel STANĚK, Radim ŠTAMPACH a Šimon LEITGEB, 2019. Population Distribution Modelling at Fine Spatio-temporal Scale Based on Mobile Phone Data. *International Journal of Digital Earth*. Roč. 12, č. 11, s. 1319–1340. ISSN 1753-8947. DOI: [10.1080/17538947.2018.1548654](https://doi.org/10.1080/17538947.2018.1548654)
+
+</details>

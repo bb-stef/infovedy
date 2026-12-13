@@ -34,6 +34,9 @@ Studie nevychází z big data v užším smyslu: jejím základem je výběrové
 
 Studie kombinuje individuální data na mikroúrovni se čtvrtletními administrativními záznamy z velkých databází. Autorky navíc vyřešily problém ztráty unikátních identifikátorů osob: panelovou strukturu obnovily dvoustupňovým párováním, nejprve deterministicky podle neměnných charakteristik a poté pravděpodobnostně pomocí modelu Random Forest.
 
-## Zdroje
+<details class="zdroje-blok">
+<summary>Zdroje</summary>
 
 - POSTEPSKA, A. a A. VOLOSHYNA, 2024. *The Effect of Ukrainian Refugees on the Local Labour Markets: The Case of Czechia*. IZA Discussion Paper č. 16965. Bonn: IZA. Dostupné z: <https://www.iza.org/publications/dp/16965/the-effect-of-ukrainian-refugees-on-the-local-labour-markets-the-case-of-czechia>
+
+</details>
