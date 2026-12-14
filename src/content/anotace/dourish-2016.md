@@ -20,10 +20,3 @@ Pro nás je nejdůležitější část o neprůhlednosti, ve které Dourish vych
 ## Percepce
 
 Podle databáze Crossref má článek přes 330 citací a podle databáze OpenAlex na něj odkazují zhruba stejnou měrou sociální vědy a informatika, méně humanitní obory a management.
-
-<details class="zdroje-blok">
-<summary>Použitá literatura</summary>
-
-- BURRELL, Jenna, 2016. How the machine ‘thinks’: Understanding opacity in machine learning algorithms. *Big Data & Society*. Roč. 3, č. 1. DOI: [10.1177/2053951715622512](https://doi.org/10.1177/2053951715622512). Citováno podle: Dourish 2016.
-
-</details>

@@ -199,6 +199,8 @@ body:has(.titul) .site-footer__inner { padding-block: 0.9rem 1.1rem; }
 .prose .data-footnote-backref { text-decoration: none; color: var(--faint); }
 /* Seznam literatury / zdrojů na konci stránky: rozbalovací blok (harvardský styl, abecedně, s předsazeným řádkem). */
 .prose .zdroje-blok { margin-top: 3.5rem; padding-top: 0.9rem; border-top: 1px solid var(--line-strong); }
+/* Více bloků za sebou (seznam literatury po částech): menší mezery, oddělené tenkou linkou. */
+.prose .zdroje-blok + .zdroje-blok { margin-top: 0.9rem; border-top-color: var(--line); }
 .prose .zdroje-blok summary { cursor: pointer; display: inline-flex; align-items: center; gap: 0.6rem; list-style: none; font-size: 1rem; font-style: italic; color: var(--accent); }
 .prose .zdroje-blok summary::-webkit-details-marker { display: none; }
 /* Šipka vlevo (›), po rozbalení se otočí dolů; vpravo malý pokyn „zobrazit“ / „skrýt“. */

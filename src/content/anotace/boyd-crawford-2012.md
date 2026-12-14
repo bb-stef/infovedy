@@ -30,11 +30,4 @@ Nás článek zaujal hlavně tím, že místo velikosti dat řeší jejich kvali
 
 Článek patří k nejcitovanějším textům o big data vůbec, podle databáze Crossref má přes 4 000 citací a podle databáze OpenAlex jsou téměř z poloviny ze sociálních věd. Odkazují na něj například i Lazer a kol. (2014) v rozboru selhání Google Flu Trends, se kterým pracujeme ve workshopu.
 
-<details class="zdroje-blok">
-<summary>Použitá literatura</summary>
-
-- LAZER, David, Ryan KENNEDY, Gary KING a Alessandro VESPIGNANI, 2014. The Parable of Google Flu: Traps in Big Data Analysis. *Science*. Roč. 343, č. 6176, s. 1203–1205. DOI: [10.1126/science.1248506](https://doi.org/10.1126/science.1248506)
-
-</details>
-
 [^jmeno]: Autorka své jméno záměrně píše malými písmeny. Proč, vysvětluje v textu: BOYD, danah, [b. r.]. *on a name* [online] [cit. 2026-12-13]. Dostupné z: <https://www.danah.org/on-a-name/>
