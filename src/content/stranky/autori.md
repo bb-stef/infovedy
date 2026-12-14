@@ -1,7 +1,7 @@
 ---
 title: Kdo co dělal
 autori: []
-stav: koncept
+stav: hotovo
 ---
 
 | Člen | UČO | Co udělal(a) |
