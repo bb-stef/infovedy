@@ -258,6 +258,7 @@ a.radek:hover .radek__nazev { text-decoration: underline; text-decoration-color:
 .btn--text { border-color: transparent; padding-inline: 0.2rem; color: var(--muted); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 0.2em; }
 .btn--text:hover { background: none; color: var(--text); text-decoration-color: var(--accent); }
 .akce { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; margin: 1.75rem 0; }
+.akce--nastroje { justify-content: center; max-width: var(--prose); margin-top: 0; }
 
 /* ---------- Test ---------- */
 .test { max-width: var(--prose); }
