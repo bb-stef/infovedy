@@ -34,12 +34,11 @@ Anotace klíčových textů se píšou zvlášť do src/content/anotace/.
 - BORGMAN, Christine L., 2015. *Big Data, Little Data, No Data: Scholarship in the Networked World*. Cambridge: MIT Press. Citováno podle: Golub a Hansson 2017.
 - BOYD, danah a Kate CRAWFORD, 2012. Critical Questions for Big Data: Provocations for a cultural, technological, and scholarly phenomenon. *Information, Communication & Society*. Roč. 15, č. 5, s. 662–679. DOI: [10.1080/1369118X.2012.678878](https://doi.org/10.1080/1369118X.2012.678878)
 - BUCKLAND, Michael, 1991. *Information and Information Systems*. Westport: Praeger. Citováno podle: Golub a Hansson 2017.
-- DE MAURO, Andrea, Marco GRECO a Michele GRIMALDI, 2016. A formal definition of Big Data based on its essential features. *Library Review*. Roč. 65, č. 3, s. 122–135. ISSN 0024-2535. DOI: [10.1108/LR-06-2015-0061](https://doi.org/10.1108/LR-06-2015-0061)
+- DE MAURO, Andrea, Marco GRECO a Michele GRIMALDI, 2016. A formal definition of Big Data based on its essential features. *Library Review*. Roč. 65, č. 3, s. 122–135. ISSN 0024-2535. DOI: [10.1108/LR-06-2015-0061](https://doi.org/10.1108/LR-06-2015-0061). Citováno podle: Golub a Hansson 2017.
 - GOLUB, Koraljka a Joacim HANSSON, 2017. (Big) Data in Library and Information Science: A Brief Overview of Some Important Problem Areas. *Journal of Universal Computer Science* [online]. Roč. 23, č. 11, s. 1098–1108 [cit. 2026-12-13]. DOI: [10.3217/jucs-023-11-1098](https://doi.org/10.3217/jucs-023-11-1098). Dostupné z: <https://www.jucs.org/jucs_23_11/big_data_in_library/jucs_23_11_1098_1108_golub.pdf>
 - HEY, Tony, Stewart TANSLEY a Kristin TOLLE, ed., 2009. *The Fourth Paradigm: Data-Intensive Scientific Discovery*. Redmond: Microsoft Research. Citováno podle: Kitchin 2014.
 - ILIADIS, Andrew a Federica RUSSO, 2016. Critical data studies: An introduction. *Big Data & Society*. Roč. 3, č. 2. DOI: [10.1177/2053951716674238](https://doi.org/10.1177/2053951716674238)
-- KITCHIN, Rob, 2014b. *The data revolution: big data, open data, data infrastructures and their consequences*. Los Angeles: SAGE. ISBN 1-4739-0825-6.
-- KITCHIN, Rob, 2014b. *The data revolution: big data, open data, data infrastructures and their consequences*. Los Angeles: SAGE. ISBN 1-4739-0825-6.
+- KITCHIN, Rob, 2014. Big Data, new epistemologies and paradigm shifts. *Big Data & Society*. Roč. 1, č. 1. DOI: [10.1177/2053951714528481](https://doi.org/10.1177/2053951714528481)
 - LAZER, David a kol., 2009. Computational Social Science. *Science*. Roč. 323, č. 5915, s. 721–723. Citováno podle: Kitchin 2014.
 - LAZER, David, Ryan KENNEDY, Gary KING a Alessandro VESPIGNANI, 2014. The Parable of Google Flu: Traps in Big Data Analysis. *Science*. Roč. 343, č. 6176, s. 1203–1205. DOI: [10.1126/science.1248506](https://doi.org/10.1126/science.1248506)
 - MITTELSTADT, Brent Daniel a Luciano FLORIDI, 2016. The Ethics of Big Data: Current and Foreseeable Issues in Biomedical Contexts. *Science and Engineering Ethics*. Roč. 22, č. 2, s. 303–341. DOI: [10.1007/s11948-015-9652-2](https://doi.org/10.1007/s11948-015-9652-2)
@@ -70,5 +69,18 @@ Anotace klíčových textů se píšou zvlášť do src/content/anotace/.
 - CHAPEKIS, A., A. LIEB, S. SHAH a A. SMITH, 2025. *What Web Browsing Data Tells Us About How AI Appears Online* [online]. Pew Research Center, 23. 5. 2025. Dostupné z: <https://www.pewresearch.org/data-labs/2025/05/23/what-web-browsing-data-tells-us-about-how-ai-appears-online/>
 - PAOLO, F. S., D. KROODSMA, J. RAYNOR, T. HOCHBERG, P. DAVIS, J. CLEARY, L. MARSAGLIA, S. OROFINO, C. THOMAS a P. HALPIN, 2024. Satellite mapping reveals extensive industrial activity at sea. *Nature*. Roč. 625, č. 7993, s. 85–91. DOI: [10.1038/s41586-023-06825-8](https://doi.org/10.1038/s41586-023-06825-8)
 - POSTEPSKA, A. a A. VOLOSHYNA, 2024. *The Effect of Ukrainian Refugees on the Local Labour Markets: The Case of Czechia*. IZA Discussion Paper č. 16965. Bonn: IZA. Dostupné z: <https://www.iza.org/publications/dp/16965/the-effect-of-ukrainian-refugees-on-the-local-labour-markets-the-case-of-czechia>
+
+</details>
+
+
+<details class="zdroje-blok">
+<summary>Workshop</summary>
+
+- CHAPPELL, Bill, 2018. Pentagon Reviews GPS Policies After Soldiers' Strava Tracks Are Seemingly Exposed. *NPR* [online]. 29. 1. 2018 [cit. 2026-12-12]. Dostupné z: <https://www.npr.org/sections/thetwo-way/2018/01/29/581597949/pentagon-reviews-gps-data-after-soldiers-strava-tracks-are-seemingly-exposed>
+- CRAWFORD, Kate, 2013. The Hidden Biases in Big Data. *Harvard Business Review* [online]. 1. 4. 2013 [cit. 2026-12-12]. Dostupné z: <https://hbr.org/2013/04/the-hidden-biases-in-big-data>
+- LAZER, David, Ryan KENNEDY, Gary KING a Alessandro VESPIGNANI, 2014. The Parable of Google Flu: Traps in Big Data Analysis. *Science*. Roč. 343, č. 6176, s. 1203–1205. DOI: [10.1126/science.1248506](https://doi.org/10.1126/science.1248506)
+- REICH, Justin, 2013. Street Bumps, Big Data, and Educational Inequality. *Education Week* [online]. 1. 3. 2013 [cit. 2026-12-12]. Dostupné z: <https://www.edweek.org/education/opinion-street-bumps-big-data-and-educational-inequality/2013/03>
+- TOLER, Aric, 2018. How to Use and Interpret Data from Strava's Activity Map. *Bellingcat* [online]. 29. 1. 2018 [cit. 2026-12-12]. Dostupné z: <https://www.bellingcat.com/resources/how-tos/2018/01/29/strava-interpretation-guide>
+- WALSH, Bryan, 2014. Google's Flu Project Shows the Failings of Big Data. *Time* [online]. 13. 3. 2014 [cit. 2026-12-12]. Dostupné z: <https://time.com/23782/google-flu-trends-big-data-problems/>
 
 </details>
