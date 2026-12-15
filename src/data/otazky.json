@@ -217,22 +217,22 @@
   },
   {
     "id": "q19",
-    "otazka": "Jaký problém ilustruje případ Street Bump v Bostonu?",
+    "otazka": "Proč podle Eszter Hargittai nelze výsledky získané z dat jedné sociální sítě automaticky zobecnit na celou populaci?",
     "moznosti": [
-      "Dávkové zpracování vždy ničí původní data.",
-      "Velká data nelze využívat v městské správě.",
-      "Některé skupiny obyvatel mohou být v datech nedostatečně zastoupeny.",
-      "Každý datový soubor musí obsahovat fotografie."
+      "Data ze sociálních sítí jsou vždy příliš malá.",
+      "Na sociálních sítích se lidé chovají jinak, protože vědí, že jsou zkoumáni.",
+      "Uživatelé sítě nejsou náhodným vzorkem společnosti, liší se například věkem, socioekonomickým statusem nebo internetovými dovednostmi.",
+      "Sociální sítě zakazují využití dat k výzkumu."
     ],
     "spravna": 2,
-    "vysvetleni": "Hlášení výmolů přicházela hlavně z bohatších čtvrtí, kde má víc lidí chytrý telefon. Chudší čtvrti v datech chyběly."
+    "vysvetleni": "Kdo kterou síť používá, a kde po něm tedy zůstávají stopy, ovlivňuje věk, gender, socioekonomický status i internetové dovednosti. Vzorek ze sociální sítě je proto zkreslený, ať je záznamů jakkoli mnoho. Nereaktivnost naopak Salganik řadí k výhodám big data."
   },
   {
     "id": "q20",
-    "otazka": "Jaké riziko ilustruje workshopový příklad aplikace Strava?",
+    "otazka": "Fitness aplikace Strava zveřejnila souhrnnou mapu tras, které si uživatelé zaznamenali při běhu nebo jízdě na kole. Analytici na ní rozpoznali polohu a provoz tajných vojenských základen. Jaké riziko tento případ ilustruje?",
     "moznosti": [
       "Datové soubory nelze vzájemně kombinovat.",
-      "Propojením dat lze odhalit informace nad rámec toho, co člověk zamýšlel sdílet.",
+      "Propojením dat mnoha lidí lze odhalit informace nad rámec toho, co kdo z nich zamýšlel sdílet.",
       "Problémem je pouze nedostatek úložného prostoru.",
       "Sportovní data nemají žádnou informační hodnotu."
     ],
