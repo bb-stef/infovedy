@@ -30,7 +30,7 @@ Model fungoval docela dobře. Ze 100 stránek, které byly věnovány AI, jich s
 
 ## Přínos
 
-Výzkumníci místo obvyklého dotazníkového šetření použili přístup založený na analýze big data – sledování 2,5 milionu návštěv webových stránek. K analýze natrénovali klasifikační model, který dokázal automaticky vyhodnotit, zda se o AI na stránce píše podstatně, nebo jen okrajově.
+Výzkumníci místo obvyklého dotazníkového šetření použili přístup založený na analýze big data – sledování 2,5 milionu návštěv webových stránek. K analýze natrénovali klasifikační model, který dokázal automaticky vyhodnotit, zda se o AI na stránce píše podstatně, nebo jen okrajově. Ukázaly se také typické limity webových big data, například personalizované uzavřené platformy typu TikTok nebo 28 % falešně pozitivních klasifikací modelu.
 
 <details class="zdroje-blok">
 <summary>Zdroje</summary>

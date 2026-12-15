@@ -9,7 +9,7 @@ stav: hotovo
 
 ## Návaznost na téma
 
-Článek propojuje big data s umělou inteligencí, které se týkají i dvě naše sondy, a klade stejnou otázku jako celý náš materiál: znamená víc dat víc poznání?
+Článek propojuje big data s umělou inteligencí, které se týká i jedna z našich sond, a klade stejnou otázku jako celý náš materiál: znamená víc dat víc poznání?
 
 ## Přínos
 

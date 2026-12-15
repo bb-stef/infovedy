@@ -9,7 +9,7 @@ stav: hotovo
 
 ## Návaznost na téma
 
-Text ukazuje, co se děje s výsledky analýzy big data, když se dostanou do rukou lidí, kteří podle nich mají rozhodovat. V sondě o ověřování analýz od AI výsledky kontrolují odborníci, kdežto tady jde o organizaci, která výsledkům nerozumí. Text navazuje i na Dourishe a neprůhlednost algoritmů.
+Text ukazuje, co se děje s výsledky analýzy big data, když se dostanou do rukou lidí, kteří podle nich mají rozhodovat. Text navazuje i na Dourishe a neprůhlednost algoritmů.
 
 ## Přínos
 
