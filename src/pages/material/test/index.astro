@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import MaterialLayout from '../../../layouts/MaterialLayout.astro';
-import { CILE } from '../../../lib/site';
+import { AUTORI_TESTU, CILE, SOUBOR_TESTU, url } from '../../../lib/site';
 
 const otazky = await getCollection('otazky');
 const pismena = ['a', 'b', 'c', 'd'];
@@ -12,7 +12,7 @@ const stav = otazky.length === 0 ? 'chybi' : otazky.length >= CILE.otazky ? 'hot
   cislo="05"
   title="Testové otázky"
   popis={`Otázky k ověření, co jste si z materiálu odnesli. U každé platí jen jedna odpověď.`}
-  autori={['David Juřík']}
+  autori={AUTORI_TESTU}
   stav={stav}
 >
   {
@@ -27,6 +27,18 @@ const stav = otazky.length === 0 ? 'chybi' : otazky.length >= CILE.otazky ? 'hot
   }
 
   <form class="test" id="test" novalidate>
+    <div class="akce">
+      <button type="submit" class="btn btn--hlavni">Vyhodnotit</button>
+      <button type="button" class="btn btn--text" id="znovu" hidden>Zkusit znovu</button>
+      <button type="button" class="btn btn--text" id="klic">Zobrazit klíč</button>
+      <button type="button" class="btn btn--text" id="tisk">Vytisknout</button>
+      <a class="btn btn--text" href={url(`material/test/${SOUBOR_TESTU}`)} download>
+        Stáhnout otázky s klíčem (DOCX)
+      </a>
+      <p class="skore" id="skore" aria-live="polite" hidden></p>
+      <p class="form-chyba" id="form-chyba" aria-live="polite"></p>
+    </div>
+
     {
       otazky.map((q, i) => (
         <fieldset class="otazka" data-spravna={q.data.spravna}>
@@ -52,14 +64,6 @@ const stav = otazky.length === 0 ? 'chybi' : otazky.length >= CILE.otazky ? 'hot
       ))
     }
 
-    <div class="akce">
-      <button type="submit" class="btn btn--hlavni">Vyhodnotit</button>
-      <button type="button" class="btn btn--text" id="znovu" hidden>Zkusit znovu</button>
-      <button type="button" class="btn btn--text" id="klic">Zobrazit klíč</button>
-      <button type="button" class="btn btn--text" id="tisk">Vytisknout</button>
-      <p class="skore" id="skore" aria-live="polite" hidden></p>
-      <p class="form-chyba" id="form-chyba" aria-live="polite"></p>
-    </div>
   </form>
 </MaterialLayout>
 

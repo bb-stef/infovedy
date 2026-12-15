@@ -19,6 +19,12 @@ export const SITE = {
   terminyWorkshopu: ['4. 12. 2026', '11. 12. 2026'],
 } as const;
 
+/** Název souboru s testovými otázkami a klíčem pro vyučujícího (generuje se při buildu). */
+/** Autoři testových otázek (stránka testu i dokument s klíčem). */
+export const AUTORI_TESTU = ['David Juřík'];
+
+export const SOUBOR_TESTU = 'big-data-testove-otazky-s-klicem.docx';
+
 export const CILE = { sondy: 5, otazky: 20, anotaceMin: 5, anotaceMax: 7 } as const;
 
 export type Stav = 'chybi' | 'koncept' | 'hotovo';
