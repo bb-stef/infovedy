@@ -13,7 +13,7 @@ stav: hotovo
 
 ## Přínos
 
-Autorky se ptají, jestli jazykové modely nemohou být „příliš velké“, a pro nás je nejdůležitější jejich zjištění, že velikost dat nezaručuje jejich rozmanitost. Data z internetu nadreprezentují mladší uživatele a lidi z rozvinutých zemí (například mezi americkými uživateli Redditu, ze kterého se data pro GPT-2 sbírala, převažují muži) a při automatickém „čištění“ se z nich navíc vytrácejí hlasy menšin, třeba stránky LGBTQ komunit. Modely tak přebírají a dál šíří předsudky, které jsou v datech.
+Autorky se ptají, jestli jazykové modely nemohou být „příliš velké“, a pro nás je nejdůležitější jejich zjištění, že velikost dat nezaručuje jejich rozmanitost. Data z internetu nadreprezentují mladší uživatele a lidi z rozvinutých zemí (například mezi americkými uživateli Redditu, odkud se vybíraly odkazy na data pro GPT-2, převažují muži) a při automatickém „čištění“ se z nich navíc vytrácejí hlasy menšin, třeba stránky LGBTQ komunit. Modely tak přebírají a dál šíří předsudky, které jsou v datech.
 
 Plynulý text, který modely vytvářejí, lidé snadno zamění za porozumění, přestože model jen skládá slova podle pravděpodobnosti, jako „stochastický papoušek“. Jako řešení autorky navrhují data pečlivě vybírat a dokumentovat a vytvářet jen tak velké soubory, jaké se dají pořádně popsat. A to je vskutku parketa informační vědy.
 

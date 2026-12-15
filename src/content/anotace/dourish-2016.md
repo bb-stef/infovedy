@@ -9,7 +9,7 @@ stav: hotovo
 
 ## Návaznost na téma
 
-Článek patří ke kritickému, společenskovědnímu pohledu na big data a tvoří dvojici s textem boyd a Crawford, protože ty se zaměřují hlavně na zkreslení při sběru dat a Dourish na zkreslení při jejich interpretaci.
+Článek patří ke kritickému, společenskovědnímu pohledu na big data a tvoří dvojici s textem boyd a Crawford, protože ty se zaměřují spíš na zkreslení při sběru dat a Dourish na zkreslení při jejich interpretaci.
 
 ## Přínos
 

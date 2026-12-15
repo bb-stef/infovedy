@@ -21,7 +21,7 @@ Proti této víře staví šest provokací:
 2. **Tvrzení o objektivitě a přesnosti jsou zavádějící.** Práce s big data je pořád subjektivní. O tom, co se měří a jak se data čistí a interpretují, rozhodují lidé.
 3. **Větší data nejsou vždy lepší data.** Uživatelé Twitteru nejsou „všichni lidé“ a účty nejsou totéž co uživatelé. Porozumět vzorku je dnes důležitější než kdy dřív.
 4. **Vytržena z kontextu ztrácejí big data svůj význam.** Vazby na sociálních sítích nejsou totéž co skutečné osobní vztahy, které sociologové zkoumají dotazníky a rozhovory.
-5. **To, že jsou data dostupná, neznamená, že je etické je použít.** Autorky připomínají případ harvardského výzkumu, v němž „anonymní“ data o 1 700 studentech z Facebooku šlo zpětně identifikovat, ačkoli studenti o sběru nevěděli.
+5. **To, že jsou data dostupná, neznamená, že je etické je použít.** Autorky připomínají případ harvardského výzkumu, v němž „anonymní“ data o 1 700 studentech z Facebooku šlo zpětně identifikovat, přičemž studenti o sběru ani nevěděli.
 6. **Omezený přístup k big data vytváří nové digitální propasti.** K opravdu velkým datům mají přístup hlavně samotné firmy, výzkumníci jsou odkázáni na to, co jim poskytnou nebo prodají.
 
 Nás článek zaujal hlavně tím, že místo velikosti dat řeší jejich kvalitu, původ, kontext a dostupnost.
