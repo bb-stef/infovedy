@@ -2,7 +2,7 @@
 title: Úvod do tématu
 popis: Co jsou big data, jak se vymezují a co se v rámci tématu zkoumá.
 autori: [Blanka Vintrová]
-stav: koncept
+stav: hotovo
 ---
 
 <!-- Text autorky z dokumentu „Big data doplněno“ (16. 12. 2026) s úpravami, které autorka schválila v dokumentu „Big data – návrhy úprav“. Jiné změny bez jejího souhlasu nedělat. -->
