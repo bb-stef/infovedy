@@ -13,7 +13,7 @@ zdroje:
   - nazev: "Bellingcat: How to Use and Interpret Data from Strava's Activity Map"
     odkaz: https://bellingcat.com/resources/how-tos/2018/01/29/strava-interpretation-guide
 autori: []
-stav: koncept
+stav: hotovo
 ---
 
 Svítící kruhy byly trasy vojáků, kteří si na vojenských základnách zaznamenávali cvičení. V odlehlých oblastech byli téměř jedinými uživateli aplikace, a jejich trasy proto na mapě vynikly. Byly tak podrobné, že prozrazovaly polohu a velikost základen, obvyklé trasy hlídek i denní režim jejich obyvatel.

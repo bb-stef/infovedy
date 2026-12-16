@@ -11,7 +11,7 @@ zdroje:
   - nazev: "Harvard Business Review: The Hidden Biases in Big Data"
     odkaz: https://hbr.org/2013/04/the-hidden-biases-in-big-data
 autori: []
-stav: koncept
+stav: hotovo
 ---
 
 Data ukazovala, kde lidé mají chytré telefony a aplikaci, ne kde jsou skutečně nejhorší silnice.

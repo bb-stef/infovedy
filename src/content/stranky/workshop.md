@@ -2,7 +2,7 @@
 title: Workshop
 popis: 45minutová edukační jednotka o big data pro dvě další skupiny.
 autori: [Adéla Gajdicová, Kamil Kaderka, Filip Trupl]
-stav: koncept
+stav: hotovo
 osnova:
   - minuty: 5
     nazev: Zahájení

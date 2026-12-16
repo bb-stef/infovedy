@@ -11,7 +11,7 @@ zdroje:
   - nazev: "Lazer a kol.: The Parable of Google Flu: Traps in Big Data Analysis (Science, 2014)"
     odkaz: https://doi.org/10.1126/science.1248506
 autori: []
-stav: koncept
+stav: hotovo
 ---
 
 Lidé vyhledávají informace o chřipce i tehdy, když o ní píšou média, nejen když jsou nemocní. Model se navíc naučil i náhodné sezónní souvislosti.
