@@ -2,6 +2,7 @@ import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
 import { Document, HeadingLevel, Packer, Paragraph, TextRun } from 'docx';
 import { AUTORI_TESTU, SITE, SOUBOR_TESTU, url } from '../../../lib/site';
+import { nezlomitelneMezery as nbsp } from '../../../lib/typografie';
 
 /**
  * Testové otázky s klíčem jako dokument Word pro vyučujícího.
@@ -38,21 +39,21 @@ export const GET: APIRoute = async ({ site }) => {
     new Paragraph({
       heading: HeadingLevel.HEADING_2,
       keepNext: true,
-      children: [new TextRun(`${i + 1}. ${q.data.otazka}`)],
+      children: [new TextRun(`${i + 1}. ${nbsp(q.data.otazka)}`)],
     }),
     ...q.data.moznosti.map(
       (m, j) =>
         new Paragraph({
           keepNext: true,
           indent: { left: 360 },
-          children: [new TextRun({ text: `${PISMENA[j]}) ${m}`, bold: j === q.data.spravna })],
+          children: [new TextRun({ text: `${PISMENA[j]}) ${nbsp(m)}`, bold: j === q.data.spravna })],
         }),
     ),
     new Paragraph({
       spacing: { before: 80, after: 240 },
       children: [
         new TextRun({ text: `Správná odpověď: ${PISMENA[q.data.spravna]})`, bold: true }),
-        ...(q.data.vysvetleni ? [new TextRun({ text: ` ${q.data.vysvetleni}`, italics: true })] : []),
+        ...(q.data.vysvetleni ? [new TextRun({ text: ` ${nbsp(q.data.vysvetleni)}`, italics: true })] : []),
       ],
     }),
   ]);

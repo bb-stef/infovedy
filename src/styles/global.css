@@ -170,6 +170,8 @@ body:has(.titul) .site-footer__inner { padding-block: 0.9rem 1.1rem; }
 /* ---------- Text (Markdown) ---------- */
 .prose { max-width: var(--prose); hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
 .prose a[href^="http"] { overflow-wrap: anywhere; }
+/* DOI zůstává celé na jednom řádku s označením „DOI:“ (nezlomitelnou mezeru doplňuje src/lib/typografie.ts). */
+.prose a[href^="https://doi.org/"] { white-space: nowrap; overflow-wrap: normal; }
 .material__body { min-width: 0; }
 .prose > :first-child { margin-top: 0; }
 .prose p, .prose ul, .prose ol { margin: 0 0 1rem; }
