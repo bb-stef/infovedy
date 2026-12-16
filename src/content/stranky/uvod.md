@@ -102,12 +102,6 @@ Další limitací je ochrana soukromí. Výzkum publikovaný v roce 2013 ukázal
 
 Konkrétní příklady obou směrů ukazujeme v kapitole Sondy, různé pohledy na téma v kapitole Přehled literatury a základních přístupů.
 
-## Subtémata
-
-<!-- Doplnit: vymezení subtémat, kterým se materiál věnuje (výstup z týmového brainstormu). -->
-
-*Doplnit vymezení subtémat.*
-
 <details class="zdroje-blok">
 <summary>Zdroje</summary>
 
