@@ -35,14 +35,56 @@ const BEZ_ROKU = /\[b\.[ \t\r\n]+r\.\]/g;
 /** Označení DOI, ISBN a ISSN se drží s číslem. */
 const OZNACENI_IDENTIFIKATORU = /\b(DOI|ISBN|ISSN):?[ \t\r\n]+(?=\S|$)/g;
 
+/*
+ * Údaje citace (ČSN ISO 690) se nezalamují uvnitř: řádek končí celým údajem
+ * a další údaj, který se už nevejde, začne na novém řádku.
+ */
+
+/** „Dostupné z:“ / „Dostupné také z:“ zůstává na řádku s odkazem. */
+const DOSTUPNE = /Dostupné(?:[ \t\r\n]+(také))?[ \t\r\n]+z:[ \t\r\n]+(?=\S|$)/g;
+
+/** „Citováno podle:“ zůstává s citovaným zdrojem. */
+const CITOVANO_PODLE = /Citováno[ \t\r\n]+podle:[ \t\r\n]+(?=\S|$)/g;
+
+/** „[cit. 2026-12-16]“ se nerozděluje (ani u spojovníků v datu). */
+const DATUM_CITACE = /\[cit\.[ \t\r\n]+(\d{4})-(\d{2})-(\d{2})\]/g;
+
+/** Číslo ISBN nebo ISSN se nezalomí u spojovníků. */
+const CISLO_ISBN_ISSN = /\b(ISBN|ISSN)(\s|\u00a0)+([\dX]+(?:-[\dX]+)+)/g;
+const bezZlomuUSpojovniku = (cislo: string) => cislo.replaceAll('-', `${SPOJENI_SLOV}-${SPOJENI_SLOV}`);
+
+/** „In:“ zůstává s tím, co následuje. */
+const IN = /(?<=^|[\s\u00a0(])In:[ \t\r\n]+(?=\S|$)/g;
+
+/** Iniciála zůstává s dalším jménem: „Rodrigo N. CALHEIROS“, „M. a D. ELLSWORTH“. */
+const INICIALA = /(?<=^|[\s\u00a0(,])([A-ZÁČĎÉÍŇÓŘŠŤÚÝŽ]\.)[ \t\r\n]+(?=[A-ZÁČĎÉÍŇÓŘŠŤÚÝŽ]|a[ \t\r\n]+(?:[A-ZÁČĎÉÍŇÓŘŠŤÚÝŽ]|kol\.))/g;
+
+/** Datum „3. 8. 2026“ se nerozděluje. */
+const DATUM = /(\d{1,2}\.)[ \t\r\n]+(\d{1,2}\.)[ \t\r\n]+(\d{4})/g;
+
+/** „a kol.“ se nerozděluje. */
+const A_KOL = /\ba[ \t\r\n]+kol\./g;
+
+/** Výčet stran „s. 60–66, 68, 128“ se nerozděluje. */
+const VYCET_CISEL = /(\d),[ \t\r\n]+(?=\d)/g;
+
 function upravText(text: string): string {
   return text
+    .replace(DOSTUPNE, (_m, take?: string) => `Dostupné${NBSP}${take ? `také${NBSP}` : ''}z:${NBSP}`)
+    .replace(CITOVANO_PODLE, `Citováno${NBSP}podle:${NBSP}`)
+    .replace(DATUM_CITACE, (_m, r: string, m: string, d: string) => `[cit.${NBSP}${bezZlomuUSpojovniku(`${r}-${m}-${d}`)}]`)
+    .replace(IN, `In:${NBSP}`)
+    .replace(INICIALA, `$1${NBSP}`)
+    .replace(DATUM, `$1${NBSP}$2${NBSP}$3`)
+    .replace(VYCET_CISEL, `$1,${NBSP}`)
+    .replace(A_KOL, `a${NBSP}kol.`)
     .replace(JEDNOPISMENNE, `$1${NBSP}`)
     .replace(PROCENTA, `$1${NBSP}$2`)
     .replace(ZKRATKY_PRED_CISLEM, `$1${NBSP}`)
     .replace(BEZ_ROKU, `[b.${NBSP}r.]`)
     .replace(ROZSAH, `$1${SPOJENI_SLOV}–${SPOJENI_SLOV}`)
-    .replace(OZNACENI_IDENTIFIKATORU, (m, oznaceni: string) => `${oznaceni}${m.includes(':') ? ':' : ''}${NBSP}`);
+    .replace(OZNACENI_IDENTIFIKATORU, (m, oznaceni: string) => `${oznaceni}${m.includes(':') ? ':' : ''}${NBSP}`)
+    .replace(CISLO_ISBN_ISSN, (_m, oznaceni: string, _mezera: string, cislo: string) => `${oznaceni}${NBSP}${bezZlomuUSpojovniku(cislo)}`);
 }
 
 /** Pro čistý text (např. obsah generovaného dokumentu Word). */
