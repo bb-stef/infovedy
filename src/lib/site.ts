@@ -64,7 +64,7 @@ export async function getKapitoly(): Promise<Kapitola[]> {
     otazky.length === 0 ? 'chybi' : otazky.length >= CILE.otazky ? 'hotovo' : 'koncept';
 
   return [
-    { cislo: '01', nazev: 'Úvod do tématu a vymezení subtémat', href: url('material/'), stav: uvod?.data.stav ?? 'chybi' },
+    { cislo: '01', nazev: 'Úvod do tématu', href: url('material/'), stav: uvod?.data.stav ?? 'chybi' },
     { cislo: '02', nazev: 'Přehled literatury a základních přístupů', href: url('material/pristupy/'), stav: pristupy?.data.stav ?? 'chybi' },
     {
       cislo: '03',

@@ -12,7 +12,7 @@ Anotace klíčových textů se píšou zvlášť do src/content/anotace/.
 -->
 
 <details class="zdroje-blok">
-<summary>Úvod do tématu a vymezení subtémat</summary>
+<summary>Úvod do tématu</summary>
 
 - BUYYA, Rajkumar, Rodrigo N. CALHEIROS a Amir Vahid DASTJERDI, ed., 2016. *Big Data: Principles and Paradigms*. Elsevier. ISBN 978-0-12-805394-2.
 - CAPPA, Francesco, Raffaele ORIANI, Enzo PERUFFO a Ian MCCARTHY, 2021. Big Data for Creating and Capturing Value in the Digitalized Environment: Unpacking the Effects of Volume, Variety, and Veracity on Firm Performance. *Journal of Product Innovation Management*. Roč. 38, č. 1, s. 49–67. DOI: [10.1111/jpim.12545](https://doi.org/10.1111/jpim.12545)

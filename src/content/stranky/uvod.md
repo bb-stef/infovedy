@@ -1,5 +1,5 @@
 ---
-title: Úvod do tématu a vymezení subtémat
+title: Úvod do tématu
 popis: Co jsou big data, jak se vymezují a co se v rámci tématu zkoumá.
 autori: [Blanka Vintrová]
 stav: koncept
